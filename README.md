@@ -13,7 +13,8 @@ Artefact repository for paper "Practical Attacks on Session Messenger and Oxen B
 + `oxen-attack.py`: The main script. Initialise a network with active nodes and existing blocks with random data, marking a fraction $p$ of nodes as malicious. Then runs the simulation loop until attack succeeds or terminate (after reaching max iteration count defined in `globals.py`). 
 
 Figure below visualises the workflow of `oxen-attack.py`: 
-![](figs/sim-workflow.svg)
+
+![Simulation Workflow](figs/sim-workflow.svg)
 
 ### Run Simulation
 Example: `python3 oxen-attack.py`
