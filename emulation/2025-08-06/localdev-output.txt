@@ -1,0 +1,528 @@
+attacker_keys:
+ ['0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e']
+2025-08-05 16:46:23.680333 new SNN
+npx hardhat run scripts/deploy-local-test.js --network localhost
+Deploying contracts to: localhost
+   ERC20 Contract deployed to: 0x7A9Ec1d04904907De0ED7b6839CcdD59c3716AC9
+   Service Node Rewards Contract deployed to: 0x86A2EE8FAf9A840F7a2c64CA3d51209F9A02081D
+   Reward Rate Pool Contract deployed to: 0x49fd2BE640DB2910c2fAb69bB8531Ab6E76127ff
+   Service Node Contribution Factory Contract deployed to: 0xA4899D35897033b927acFCf422bc745916139776
+2025-08-05 16:46:25.677475 Using 'testdata/' for data files and logs
+### wallet address None, testdata//wallet-19000/wallet.address.txt
+### wallet address None, testdata//wallet-19001/wallet.address.txt
+### wallet address None, testdata//wallet-19002/wallet.address.txt
+2025-08-05 16:46:25.677843 Starting new oxend service nodes with RPC 15000 15001 15002 15003 15004 15005 15006 15007 15008 15009 15010 15011 15012 15013 15014 15015 15016 15017 15018 15019 15020 15021 15022 15023 15024 15025 15026 15027 15028 15029 15030 15031 15032 15033 15034 15035 15036 15037 15038 15039 15040
+2025-08-05 16:46:25.988374 Starting new regular oxend nodes with RPC on 127.0.0.1 ports 17000 17001 17002
+2025-08-05 16:46:26.018766 Waiting for all oxend's to get ready
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15003 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15004 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15005 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15006 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15006 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15007 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15008 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15009 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15010 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15011 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15012 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15013 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15014 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15015 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15016 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15017 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15018 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15019 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15020 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15021 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15022 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15023 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15024 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15025 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15026 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15027 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15028 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15029 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15030 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15031 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15032 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15033 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15034 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15035 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15036 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15037 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15038 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15039 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:15040 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:17000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:17001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+  127.0.0.1:17002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_info'}
+2025-08-05 16:46:26.416681 Oxends are ready. Starting wallets in parallel
+2025-08-05 16:46:26.416712 Starting new RPC wallet Alice at 127.0.0.1:19000
+2025-08-05 16:46:26.416753 Starting new RPC wallet Bob at 127.0.0.1:19001
+2025-08-05 16:46:26.416765 Starting new RPC wallet Mike at 127.0.0.1:19002
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'create_wallet', 'params': {'filename': 'wallet', 'password': '', 'language': 'English'}}
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'create_wallet', 'params': {'filename': 'wallet', 'password': '', 'language': 'English'}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'create_wallet', 'params': {'filename': 'wallet', 'password': '', 'language': 'English'}}
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'create_wallet', 'params': {'filename': 'wallet', 'password': '', 'language': 'English'}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'create_wallet', 'params': {'filename': 'wallet', 'password': '', 'language': 'English'}}
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'create_wallet', 'params': {'filename': 'wallet', 'password': '', 'language': 'English'}}
+Started RPC Wallet - Bob, on 127.0.0.1:19001
+Started RPC Wallet - Mike, on 127.0.0.1:19002
+Started RPC Wallet - Alice, on 127.0.0.1:19000
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_address'}
+2025-08-05 16:46:27.046944 Wallet Alice is ready: dV3VPpR5TgwNp1eMurUbMKMJeckeUD61EjLjp5WfN29q2q2petNXBeUabfrrq5XdxPdbEvgpqrqEDXCS9DombXRs2JmXS7tdA
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_address'}
+2025-08-05 16:46:27.053634 Wallet Bob is ready: dV1yzQZTK7cQVnugc4thb8AsMSepfEn5xFTzyPjuksscgeSBPymaWXv9DAXJPwTWLW7JvR8RyYioEWktUCTpBrGX2mTXrPkAh
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_address'}
+2025-08-05 16:46:27.059945 Wallet Mike is ready: dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+2025-08-05 16:46:37.066021 Balances:
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_balance'}
+2025-08-05 16:46:37.077075     Alice: 0.000000000 (total) with 0.000000000 (unlocked)
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_balance'}
+2025-08-05 16:46:37.082614     Bob  : 0.000000000 (total) with 0.000000000 (unlocked)
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_balance'}
+2025-08-05 16:46:37.087552     Mike : 0.000000000 (total) with 0.000000000 (unlocked)
+2025-08-05 16:46:37.087586 Mining 46 blocks to wallet Mike
+2025-08-05 16:46:40,104 - H9 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:40,110 - 	active sn (0):
+[]
+2025-08-05 16:46:40,110 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:40,113 - {'error': {'code': -1, 'message': 'Failed to query any quorums at all'}, 'id': '0', 'jsonrpc': '2.0'}
+2025-08-05 16:46:40.113891 Mined 9/47
+2025-08-05 16:46:40,374 - H20 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:40,376 - 	active sn (0):
+[]
+2025-08-05 16:46:40,377 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:40,379 - {'error': {'code': -1, 'message': 'Failed to query any quorums at all'}, 'id': '0', 'jsonrpc': '2.0'}
+2025-08-05 16:46:40.379975 Mined 20/47
+2025-08-05 16:46:40,807 - H37 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:43,008 - 	active sn (0):
+[]
+2025-08-05 16:46:43,008 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:43,011 - 	obligation quorum has 0 attackers: []
+2025-08-05 16:46:43,011 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:43.011401 Mined 37/47
+2025-08-05 16:46:43.270164 Mined 47/47
+2025-08-05 16:46:46.555269 Waiting for all nodes to sync to height 47
+2025-08-05 16:46:46.603965 All nodes synced to height 47
+2025-08-05 16:46:46.603983 Submitting first round of service node registrations:
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 47, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6 a11416426ad8b0c1297123828e2f97b447f1774c9fe2cf2b4825f2461a93410d2aaaa6b5b8a2f6ae0bcd6f672dcd83b2b3533fd9d7cccaa9de78d3b53d62420d'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 47, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd 952c370452f8591150e23af4e59d26ffb8b4a57557aa1b431132963a3f8961096656dd787dc11cfe256221de3e43cf3414f249b990d4beb0369d548d9e629305'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 47, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc b9476bbd950a355110e275905be4de01b42a232faf7568ab3283696dad992d0d2f8a856e3e3d0142e46be1143009906ca5a49842f28c62ea1f65be7ab7d9dc01'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 47, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15003 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039 301ddf8201ca97a10822917e3cce835ec05f3b545beeb94b6880149c07d71f0f919fc51118629bf05567ff88360778a28905ab53e40373d02e19b57622533101'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 47, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15004 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557 85a85849a09170ea0632ac6b49824eff176438958346aece24e8b0b657bbfa051e5d8217303970e14fb13326ffdce70412c3b99e96058172fe0eb6ceafff5407'}}
+.
+2025-08-05 16:46:47.172990 Going back to mining
+2025-08-05 16:46:47.173032 Mining 82 blocks to wallet Mike
+2025-08-05 16:46:49,897 - H50 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:49,961 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:49,961 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:49,964 - 	obligation quorum has 5 attackers: ['0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd']
+2025-08-05 16:46:49,964 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:49.965021 Mined 50/129
+2025-08-05 16:46:50,294 - H52 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:50,312 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:50,312 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:50,315 - 	obligation quorum has 5 attackers: ['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6']
+2025-08-05 16:46:50,315 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:50.315232 Mined 52/129
+2025-08-05 16:46:50,580 - H58 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:50,583 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:50,583 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:50,623 - 	obligation quorum has 5 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:50,623 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:50.623666 Mined 58/129
+2025-08-05 16:46:50,880 - H64 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:50,883 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:50,884 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:50,886 - 	obligation quorum has 5 attackers: ['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6']
+2025-08-05 16:46:50,886 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:50.886711 Mined 64/129
+2025-08-05 16:46:51,142 - H72 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:51,146 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:51,146 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:51,149 - 	obligation quorum has 5 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:46:51,149 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:51.149609 Mined 72/129
+2025-08-05 16:46:51,525 - H77 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:51,538 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:51,538 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:51,542 - 	obligation quorum has 5 attackers: ['0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd']
+2025-08-05 16:46:51,542 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:51.542214 Mined 77/129
+2025-08-05 16:46:51,857 - H82 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:51,860 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:51,860 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:51,863 - 	obligation quorum has 5 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:46:51,863 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:51.863384 Mined 82/129
+2025-08-05 16:46:52,125 - H90 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:52,235 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:52,235 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:52,237 - 	obligation quorum has 5 attackers: ['0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6']
+2025-08-05 16:46:52,237 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:52.238009 Mined 90/129
+2025-08-05 16:46:52,502 - H92 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:52,505 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:52,505 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:52,508 - 	obligation quorum has 5 attackers: ['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:52,508 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:52.508148 Mined 92/129
+2025-08-05 16:46:52,905 - H98 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:52,907 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:52,907 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:52,909 - 	obligation quorum has 5 attackers: ['0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc']
+2025-08-05 16:46:52,909 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:52.910047 Mined 98/129
+2025-08-05 16:46:53,167 - H107 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:53,172 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:53,172 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:53,176 - 	obligation quorum has 5 attackers: ['0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6']
+2025-08-05 16:46:53,176 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:53.176338 Mined 107/129
+2025-08-05 16:46:53,433 - H113 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:53,436 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:53,436 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:53,439 - 	obligation quorum has 5 attackers: ['0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd']
+2025-08-05 16:46:53,439 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:53.439290 Mined 113/129
+2025-08-05 16:46:53,696 - H116 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:53,699 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:53,699 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:53,702 - 	obligation quorum has 5 attackers: ['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:53,702 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:53.702825 Mined 116/129
+2025-08-05 16:46:53,962 - H121 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:53,970 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:53,970 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:54,001 - 	obligation quorum has 5 attackers: ['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc']
+2025-08-05 16:46:54,001 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:54.001501 Mined 121/129
+2025-08-05 16:46:54,329 - H124 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:46:54,333 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:46:54,333 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:46:54,336 - 	obligation quorum has 5 attackers: ['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:46:54,336 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:46:54.336645 Mined 124/129
+2025-08-05 16:46:54.597662 Mined 129/129
+2025-08-05 16:46:54.600248 Balances:
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_balance'}
+2025-08-05 16:46:54.814995     Alice: 0.000000000 (total) with 0.000000000 (unlocked)
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19001 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_balance'}
+2025-08-05 16:46:54.877535     Bob  : 0.000000000 (total) with 0.000000000 (unlocked)
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'refresh'}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_balance'}
+2025-08-05 16:46:54.899652     Mike : 14620.956623696 (total) with 8015.956623696 (unlocked)
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'transfer_split', 'params': {'destinations': [{'address': 'dV3VPpR5TgwNp1eMurUbMKMJeckeUD61EjLjp5WfN29q2q2petNXBeUabfrrq5XdxPdbEvgpqrqEDXCS9DombXRs2JmXS7tdA', 'amount': 150000000000}], 'priority': 1}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'transfer_split', 'params': {'destinations': [{'address': 'dV1yzQZTK7cQVnugc4thb8AsMSepfEn5xFTzyPjuksscgeSBPymaWXv9DAXJPwTWLW7JvR8RyYioEWktUCTpBrGX2mTXrPkAh', 'amount': 150000000000}], 'priority': 1}}
+2025-08-05 16:46:55.640226 Submitting more service node registrations:   127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 115, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15005 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096 0ee07a62b81e811bd9e368369ade83d3e0d7e5d5c16a0c8b11ae38d9173d7009c6bda40604ea6e6c70efc57e08c94676232b0cc15175217a62a9ef07d3f75e0c'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 121, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15006 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f 82de34c76f46dd8143be1a6406a5302783d3f8aed84c0319f09d29d5d83a0201f22848de8150b1f3ab9750093092bf4a0c6b967404a01f4d5e8016d6b0f16a06'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 122, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15007 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2 71da1b76760d514e0977219708ca8418450ddbc7b7132f7fb17eb9058b27c5096733476c99c239336028cba8d5035f6c6198a7fddb6573483e3fa9f55a2d4e05'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 127, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15008 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a 5bb64b6b3b4b931bb384f095d7b081230d1b052402fa5aa9018b5473eeb6420c6f00f099ad62bda9d2d4af2f96ecfef651ed447f0e61b7bee576f03c0d0d9601'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15009 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447 93ccfbe44f0f87ab6f5dac0175538156417d4d211b4386d9e03e0bcbf466a100816828bd6b6b0db5ed186a1b8dc00f7b10695b52bdeb0064a62bee57b34efe06'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15010 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f 9dcbe957d2b2fe0d1b002688dd6cc75ac4227ed47f09fd821a15a22ad0f3ea07e77289498849fbb0bb621ed3055313fe3be636af924b562058a74c18a348ea0f'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15011 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e 1a9cd986b6d8f24b9df9a1a24e6af9dfe5df32b71ca8b3d903e1b46777a85f02c52c82c2aa1ef6a874911c2556cbd1d7813e51eb72ebe0ae34de499d552ad303'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15012 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd 6510d63ebf28020606c5e305b019056af12d9954c98fdfffbc72da58c2706b0c193c844cc7c7393362b213a4c6811a40dc7ffea3dc4fa6f8f0516a1ebeccab04'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15013 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e 3f3f198bd5ee6f6f931649d000022fba7ed0b2940e0618eb21e31ef055a0b802000b9be3df2b3850a1de424635ac99ff7ef14a60a58073fb1c4a24a755f08607'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15014 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6 a5c36ab131fb5d0f7344f9356e16e03df394e45e5c505cf99e52c5a759192c050ebe62bcea069b02264d18273b9fd56559b165353862bf13bb15a145f46fa906'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15015 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c 7a7c5f614d48cf8b7d6221ec1cf9b976b47adde67d48180a0e3a5720d12302022738065ec64392e2e0c575dd0136f5faf222053d124a6bbce2097617a64e1107'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15016 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c 7277817b1b4afc39c2078ba4547decacd20605781b4eb873a3c09865251d40017a7aacd3ab2e504dac00fc59fbdcd7588c3beb21fef1f009528d4ea1ef301c05'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15017 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980 e766061b77be09bbf2d1c9cba2624b56fd72c33a5afa4c7484c489804935a20a5d706f0af576272f38f8e2d31d3a453eb9dc0aba8196ae374c37c4341633fc05'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15018 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5 c1da2a2b76378850040a13bde2a1b050a6b1a0a2598733c6c1b2245c46f03404f389bd21e3f4a6a36c39c2bb95695d6347b179bf90fb7b505d64b8dee695ab0f'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15019 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76 57c3f6d24ade9de2d3d84e5fc721f08266bcec3f9c00e95120e4aec956341b0fe025dda2affa5111220d6efbd84bfc15d60e573b432742ee32178bd54af8630b'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15020 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9 032d41ddd558bf1fe004889164cd5665a8aad4f0b9228a2d179454fe8fbb620760bcbfec5e8213e7f9296b267c4bc09e2efb1c81e13c09b15512ee15be181204'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15021 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc 2592d93b90a3484a44daecec8140e0eeaebfec0c2d9c15ad6748ce5ec9cc3106ffb2f382c32f90c128e5bee54368b30b44ef4058e8bab66900f63956ff22300e'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15022 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e 4a6b4bea34fb52501d34d9f739b9cd46cc3c79560b8cf0fd47cf7110c1c51b06afb7914c2abd1052e5cc1e78a93802c4e995a9234ce2ab1b4b2312fea417a60b'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15023 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a b879efad3f0535c2399ebddd38651226fb96cf7895f51eeaaaea25eb83b4d80a93ba3f4f3a6464420ab497a006c0f36be68ce4c7e6328d373844ca741bfcef01'}}
+.  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_staking_requirement'}
+rpc_result: {'height': 129, 'staking_requirement': 1000000000, 'status': 'OK'}
+  127.0.0.1:15024 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_node_registration_cmd', 'params': {'contributor_addresses': ['dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX'], 'contributor_amounts': [1000000000], 'operator_cut': '100', 'staking_requirement': 1000000000}}
+  127.0.0.1:19002 => {'jsonrpc': '2.0', 'id': '0', 'method': 'register_service_node', 'params': {'register_service_node_str': 'register_service_node 10000 dV3iSk37ASSLpCDDKSXJ3HLnz7izbJvHwUVsg2tXQzdFbHpqZxBLiRnNk1HYvwqvaiK9Lp9nHeLSahB2AFQHXwUa2DWdWhMeX 1000000000 19 874e1dd930262eba007265cfa1f004e765e71259fedcd8279360897d5579d449 04d74a18db0c09ec6c4cd2ea26a5188270fd4d481cc9b9431b6666892fbde30806a80012cb2fd0169b82122e6b0318ddac688f97f19b71aabc845a62e0eaa303'}}
+Failed to submit service node registration tx: Exception thrown, staking process could not be completed: Not enough unlocked money
+2025-08-05 16:46:58.475840 Mining 30 blocks to wallet Mike
+2025-08-05 16:47:00,906 - H130 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:47:00,909 - 	active sn (5):
+['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:47:00,909 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:47:00,912 - 	obligation quorum has 5 attackers: ['0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:47:00,912 - 	obligation quorum has 0 honest workers: []
+2025-08-05 16:47:00.912173 Mined 130/159
+2025-08-05 16:48:14,107 - H131 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:48:14,110 - 	active sn (24):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:48:14,110 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:48:14,111 - 	obligation quorum has 9 attackers: ['27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096']
+2025-08-05 16:48:14,111 - 	obligation quorum has 7 honest workers: ['776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e']
+2025-08-05 16:48:14,111 - 	pulse quorum has 5 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096']
+2025-08-05 16:48:14.111657 Mined 131/159
+2025-08-05 16:49:28,050 - H132 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:49:28,052 - 	active sn (24):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:49:28,052 - 	deregistered sn (0):
+[]
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:49:28,054 - 	obligation quorum has 4 attackers: ['33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f']
+2025-08-05 16:49:28,054 - 	obligation quorum has 3 honest workers: ['7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc']
+2025-08-05 16:49:28,054 - 	pulse quorum has 6 attackers: ['3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f']
+2025-08-05 16:49:28.054243 Mined 132/159
+2025-08-05 16:51:41,915 - H133 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:51:41,917 - 	active sn (17):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:51:41,917 - 	deregistered sn (7):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:51:41,918 - 	obligation quorum has 7 attackers: ['12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:51:41,918 - 	obligation quorum has 2 honest workers: ['84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd']
+2025-08-05 16:51:41,918 - 	pulse quorum has 7 attackers: ['0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:51:41.918619 Mined 133/159
+2025-08-05 16:53:55,714 - H134 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:53:55,716 - 	active sn (17):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:53:55,716 - 	deregistered sn (7):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:53:55,717 - 	obligation quorum has 7 attackers: ['12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447']
+2025-08-05 16:53:55,717 - 	obligation quorum has 2 honest workers: ['46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+2025-08-05 16:53:55,717 - 	pulse quorum has 9 attackers: ['3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447']
+2025-08-05 16:53:55.717625 Mined 134/159
+2025-08-05 16:55:09,814 - H135 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:55:09,816 - 	active sn (16):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:55:09,816 - 	deregistered sn (8):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:55:09,817 - 	obligation quorum has 9 attackers: ['0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f']
+2025-08-05 16:55:09,817 - 	obligation quorum has 3 honest workers: ['6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c']
+2025-08-05 16:55:09,817 - 	pulse quorum has 7 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e']
+2025-08-05 16:55:09.817595 Mined 135/159
+2025-08-05 16:57:23,674 - H136 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:57:23,675 - 	active sn (15):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:57:23,675 - 	deregistered sn (9):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:57:23,677 - 	obligation quorum has 9 attackers: ['159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447']
+2025-08-05 16:57:23,677 - 	obligation quorum has 2 honest workers: ['6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c']
+2025-08-05 16:57:23,677 - 	pulse quorum has 8 attackers: ['0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2']
+2025-08-05 16:57:23.677349 Mined 136/159
+2025-08-05 16:58:38,391 - H137 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:58:38,393 - 	active sn (14):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:58:38,393 - 	deregistered sn (10):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:58:38,394 - 	obligation quorum has 9 attackers: ['0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f']
+2025-08-05 16:58:38,394 - 	obligation quorum has 1 honest workers: ['6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c']
+2025-08-05 16:58:38,394 - 	pulse quorum has 10 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557']
+2025-08-05 16:58:38.394639 Mined 137/159
+2025-08-05 16:59:51,547 - H138 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 16:59:51,548 - 	active sn (14):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 16:59:51,548 - 	deregistered sn (10):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 16:59:51,549 - 	obligation quorum has 10 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2']
+2025-08-05 16:59:51,549 - 	obligation quorum has 2 honest workers: ['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c']
+2025-08-05 16:59:51,549 - 	pulse quorum has 9 attackers: ['33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e']
+2025-08-05 16:59:51.549961 Mined 138/159
+2025-08-05 17:01:05,757 - H139 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 17:01:05,759 - 	active sn (14):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 17:01:05,759 - 	deregistered sn (10):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 17:01:05,760 - 	obligation quorum has 10 attackers: ['0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f']
+2025-08-05 17:01:05,760 - 	obligation quorum has 2 honest workers: ['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c']
+2025-08-05 17:01:05,761 - 	pulse quorum has 10 attackers: ['3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd']
+2025-08-05 17:01:05.761055 Mined 139/159
+2025-08-05 17:02:19,428 - H140 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 17:02:19,435 - 	active sn (14):
+['7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 17:02:19,435 - 	deregistered sn (10):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 17:02:19,437 - 	obligation quorum has 8 attackers: ['12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f']
+2025-08-05 17:02:19,437 - 	obligation quorum has 0 honest workers: []
+2025-08-05 17:02:19,437 - 	pulse quorum has 10 attackers: ['42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2']
+2025-08-05 17:02:19.437610 Mined 140/159
+2025-08-05 17:05:34,306 - H141 sn info and quorum state:
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_service_nodes'}
+2025-08-05 17:05:34,308 - 	active sn (12):
+['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039']
+2025-08-05 17:05:34,308 - 	deregistered sn (12):
+['8050d5c68631736452197a61b03b0e3029055a464846b24b76db9c3f025601cc', '7c0dfa9ff63c2f5486504bcb3a4694ebabd41c75f003f2cc9a1f765928279e76', '776706d0e2d11bb724bc99fab522d2e22824f96084c5b4c581221c349b041980', '6f667ac1d15e4563ac98bc6d1f7b38893d0f97d6fa3300441c6ca05409499b2c', '7abb9c01985f167cac0a848cc945b2399110c3e1c64033aee56395072f848ea5', '7e7ae3e5a267a9a9137d852d3dcfe82cfea0a762961299f3c4e34c08321c07e9', '837e9d2dfcde31b340039a7fdc9a81eb3adc44fb55e70a9d01145589b13deb6e', '6b8f1807d91bbd09061c58820ff6bb141ba41bf05b254ab1a698b654f2b2cda6', '478d9bf370e42df1659aeaff4bd65436a13ec9c8650b34bda02a470c03dc7f0e', '46517bd266f5bca57f3a85d25717605c96de46d751e3df3c1cdd253441d8b0cd', '6bdc7bcb1be06a66838189f9fa3b11b7dd6cae1934d42a1390fefdab7e22dc5c', '84f484e75c3232dfff3696b6d13a1d061b9f8849ce7c7a019cae8aa61d4b9b7a']
+  127.0.0.1:15000 => {'jsonrpc': '2.0', 'id': '0', 'method': 'get_quorum_state'}
+2025-08-05 17:05:34,309 - 	obligation quorum has 10 attackers: ['02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '33204d72057138c20415444eeecb458a1f5ff0a68507eaeb46dbbeed9cd3a447', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096']
+2025-08-05 17:05:34,309 - 	obligation quorum has 0 honest workers: []
+2025-08-05 17:05:34,309 - 	pulse quorum has 11 attackers: ['02efaa5aa321bc33ebbc407491dfe8496ae378f13eb1a03b3f90423d28e3b8cc', '159ec7245f989a6286e0bdf9a6ecc3a5a170d923564c5cebe427dd1ad23fc35f', '0a91de6611d06b536c1e539af3e607dc0dc3322296d749a88c5360af11ddb039', '12d4b3cb3ae244552345858bf97743e8cfee14c8225100c0358afcf3c6ccf096', '02073d71c1234c40375dab1edab604fdf629a99d2170a427a8cae4e9b6d996fd', '3d1404d105cd2d04d9cce6b14858887929d1ea17825604cba33256c28ae3897f', '3092b267c0c79f01acc1c62a528afa3ba1a0ac01c02927d96a3648256ef2541a', '42738e8790c6c928e914ad0c92d6fdefc1761c5793678f9b05d9d59baa2d419e', '0ab71ca637014fd9cdbee3ee4e668e4f8c21471acd13c5eab8032dd2c5508557', '27ffed410abb3912187d0baec7ec722d822e2c7bc9dc7c47612d3294135f3bb2', '0087ae2d9119846bf2d263a0cb670cd61797d8f1ca5af3fd22f12668ed9159b6']

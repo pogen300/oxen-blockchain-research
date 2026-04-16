@@ -1,0 +1,108 @@
+use_fast_strategy: True
+adversary controls 23.0% of the network (460/2000)
+iteration 100 - adversary controls 23.0% of the network (460/2000)
+iteration 200 - adversary controls 23.0% of the network (460/2000)
+H 252 - recommissioned 0, decommissioned 0, removed 40
+iteration 300 - adversary controls 23.46938775510204% of the network (460/1960)
+iteration 400 - adversary controls 23.46938775510204% of the network (460/1960)
+iteration 500 - adversary controls 23.46938775510204% of the network (460/1960)
+H 523 - recommissioned 0, decommissioned 0, removed 37
+H 549 - recommissioned 0, decommissioned 0, removed 37
+H 573 - recommissioned 0, decommissioned 0, removed 38
+iteration 600 - adversary controls 24.838012958963283% of the network (460/1852)
+iteration 700 - adversary controls 24.838012958963283% of the network (460/1852)
+H 716 - recommissioned 0, decommissioned 0, removed 34
+H 757 - recommissioned 0, decommissioned 0, removed 40
+H 767 - recommissioned 0, decommissioned 0, removed 36
+iteration 800 - adversary controls 26.376146788990823% of the network (460/1744)
+H 866 - recommissioned 0, decommissioned 0, removed 41
+H 881 - recommissioned 0, decommissioned 0, removed 30
+iteration 900 - adversary controls 27.46268656716418% of the network (460/1675)
+H 948 - recommissioned 0, decommissioned 0, removed 32
+iteration 1000 - adversary controls 27.946537059538272% of the network (460/1646)
+H 1049 - recommissioned 0, decommissioned 0, removed 40
+H 1052 - recommissioned 0, decommissioned 0, removed 33
+H 1083 - recommissioned 0, decommissioned 0, removed 38
+iteration 1100 - adversary controls 29.792746113989637% of the network (460/1544)
+H 1110 - recommissioned 0, decommissioned 0, removed 34
+H 1158 - recommissioned 0, decommissioned 0, removed 40
+H 1179 - recommissioned 0, decommissioned 0, removed 32
+iteration 1200 - adversary controls 31.767955801104975% of the network (460/1448)
+H 1203 - recommissioned 0, decommissioned 0, removed 36
+H 1285 - recommissioned 0, decommissioned 0, removed 35
+iteration 1300 - adversary controls 33.28509406657019% of the network (460/1382)
+H 1303 - recommissioned 0, decommissioned 0, removed 32
+H 1306 - recommissioned 0, decommissioned 0, removed 34
+H 1358 - recommissioned 0, decommissioned 0, removed 37
+H 1360 - recommissioned 0, decommissioned 0, removed 33
+H 1377 - recommissioned 0, decommissioned 0, removed 35
+H 1390 - recommissioned 0, decommissioned 0, removed 28
+H 1400 - recommissioned 0, decommissioned 0, removed 37
+iteration 1400 - adversary controls 38.983050847457626% of the network (460/1180)
+H 1410 - recommissioned 0, decommissioned 0, removed 34
+H 1415 - recommissioned 0, decommissioned 0, removed 33
+H 1429 - recommissioned 0, decommissioned 0, removed 30
+H 1464 - recommissioned 0, decommissioned 0, removed 32
+H 1470 - recommissioned 0, decommissioned 0, removed 34
+H 1481 - recommissioned 0, decommissioned 0, removed 33
+iteration 1500 - adversary controls 44.18828049951969% of the network (460/1041)
+H 1503 - recommissioned 0, decommissioned 0, removed 28
+H 1505 - recommissioned 0, decommissioned 0, removed 34
+H 1521 - recommissioned 0, decommissioned 0, removed 31
+H 1522 - recommissioned 0, decommissioned 0, removed 19
+H 1527 - recommissioned 0, decommissioned 0, removed 29
+H 1539 - recommissioned 0, decommissioned 0, removed 30
+H 1542 - recommissioned 0, decommissioned 0, removed 34
+H 1552 - recommissioned 0, decommissioned 0, removed 25
+H 1553 - recommissioned 0, decommissioned 0, removed 23
+H 1580 - recommissioned 0, decommissioned 0, removed 33
+H 1588 - recommissioned 0, decommissioned 0, removed 27
+H 1590 - recommissioned 0, decommissioned 0, removed 31
+H 1593 - recommissioned 0, decommissioned 0, removed 30
+H 1596 - recommissioned 0, decommissioned 0, removed 30
+H 1599 - recommissioned 0, decommissioned 0, removed 29
+iteration 1600 - adversary controls 61.08897742363878% of the network (460/753)
+H 1619 - recommissioned 0, decommissioned 0, removed 18
+H 1621 - recommissioned 0, decommissioned 0, removed 26
+H 1632 - recommissioned 0, decommissioned 0, removed 24
+H 1633 - recommissioned 0, decommissioned 0, removed 21
+H 1634 - recommissioned 0, decommissioned 0, removed 21
+H 1635 - recommissioned 0, decommissioned 0, removed 27
+H 1636 - recommissioned 0, decommissioned 0, removed 23
+H 1637 - recommissioned 0, decommissioned 0, removed 27
+H 1638 - recommissioned 0, decommissioned 0, removed 26
+H 1639 - recommissioned 0, decommissioned 0, removed 28
+H 1640 - recommissioned 0, decommissioned 0, removed 28
+H 1641 - recommissioned 0, decommissioned 0, removed 23
+H 1642 - recommissioned 0, decommissioned 0, removed 31
+H 1643 - recommissioned 0, decommissioned 0, removed 32
+H 1644 - recommissioned 0, decommissioned 0, removed 19
+H 1651 - recommissioned 0, decommissioned 0, removed 28
+H 1655 - recommissioned 0, decommissioned 0, removed 24
+H 1656 - recommissioned 0, decommissioned 0, removed 25
+H 1662 - recommissioned 0, decommissioned 0, removed 19
+H 1663 - recommissioned 0, decommissioned 0, removed 24
+H 1668 - recommissioned 0, decommissioned 0, removed 25
+H 1670 - recommissioned 0, decommissioned 0, removed 22
+H 1671 - recommissioned 0, decommissioned 0, removed 23
+H 1673 - recommissioned 0, decommissioned 0, removed 28
+H 1674 - recommissioned 0, decommissioned 0, removed 17
+H 1675 - recommissioned 0, decommissioned 0, removed 19
+H 1677 - recommissioned 0, decommissioned 0, removed 27
+H 1683 - recommissioned 0, decommissioned 0, removed 19
+H 1687 - recommissioned 0, decommissioned 0, removed 26
+H 1688 - recommissioned 0, decommissioned 0, removed 22
+H 1689 - recommissioned 0, decommissioned 0, removed 21
+H 1691 - recommissioned 0, decommissioned 0, removed 22
+H 1693 - recommissioned 0, decommissioned 0, removed 28
+H 1695 - recommissioned 0, decommissioned 0, removed 24
+H 1696 - recommissioned 0, decommissioned 0, removed 30
+H 1698 - recommissioned 0, decommissioned 0, removed 19
+H 1699 - recommissioned 0, decommissioned 0, removed 17
+iteration 1700 - adversary controls 91.81636726546905% of the network (460/501)
+adversary controls 91.81636726546905% of the network (460/501)
+Attack 1: 138/279
+Attack 2: 0/0
+decom snodes: 0
+removed snodes: 1499
+cnt_algorithm_wrong: 0

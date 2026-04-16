@@ -1,0 +1,1112 @@
+use_fast_strategy: True
+adversary controls 26.0% of the network (520/2000)
+iteration 100 - adversary controls 26.0% of the network (520/2000)
+iteration 200 - adversary controls 26.0% of the network (520/2000)
+H 208 - recommissioned 0, decommissioned 14, removed 0
+H 275 - recommissioned 0, decommissioned 22, removed 0
+iteration 300 - adversary controls 26.476578411405292% of the network (520/1964)
+H 318 - recommissioned 1, decommissioned 0, removed 0
+H 326 - recommissioned 1, decommissioned 0, removed 0
+H 331 - recommissioned 1, decommissioned 0, removed 0
+H 332 - recommissioned 0, decommissioned 22, removed 0
+H 338 - recommissioned 1, decommissioned 0, removed 0
+H 343 - recommissioned 0, decommissioned 17, removed 0
+H 345 - recommissioned 1, decommissioned 0, removed 0
+H 346 - recommissioned 1, decommissioned 0, removed 0
+H 350 - recommissioned 1, decommissioned 0, removed 0
+H 352 - recommissioned 1, decommissioned 0, removed 0
+H 354 - recommissioned 1, decommissioned 0, removed 0
+H 359 - recommissioned 1, decommissioned 0, removed 0
+H 367 - recommissioned 0, decommissioned 29, removed 0
+H 371 - recommissioned 2, decommissioned 0, removed 0
+H 376 - recommissioned 1, decommissioned 0, removed 0
+H 377 - recommissioned 0, decommissioned 29, removed 0
+H 379 - recommissioned 1, decommissioned 0, removed 0
+H 387 - recommissioned 2, decommissioned 0, removed 0
+H 389 - recommissioned 4, decommissioned 0, removed 0
+H 394 - recommissioned 1, decommissioned 0, removed 0
+iteration 400 - adversary controls 27.659574468085108% of the network (520/1880)
+H 403 - recommissioned 2, decommissioned 0, removed 0
+H 410 - recommissioned 3, decommissioned 0, removed 0
+H 411 - recommissioned 1, decommissioned 0, removed 0
+H 412 - recommissioned 1, decommissioned 0, removed 0
+H 414 - recommissioned 3, decommissioned 0, removed 0
+H 416 - recommissioned 3, decommissioned 0, removed 0
+H 418 - recommissioned 1, decommissioned 0, removed 0
+H 419 - recommissioned 1, decommissioned 0, removed 0
+H 422 - recommissioned 1, decommissioned 0, removed 0
+H 427 - recommissioned 1, decommissioned 0, removed 0
+H 431 - recommissioned 1, decommissioned 0, removed 0
+H 432 - recommissioned 1, decommissioned 0, removed 0
+H 434 - recommissioned 0, decommissioned 32, removed 0
+H 438 - recommissioned 3, decommissioned 0, removed 0
+H 439 - recommissioned 2, decommissioned 0, removed 0
+H 441 - recommissioned 3, decommissioned 0, removed 0
+H 442 - recommissioned 1, decommissioned 0, removed 0
+H 444 - recommissioned 1, decommissioned 0, removed 0
+H 445 - recommissioned 0, decommissioned 26, removed 0
+H 448 - recommissioned 1, decommissioned 0, removed 0
+H 453 - recommissioned 2, decommissioned 0, removed 0
+H 454 - recommissioned 2, decommissioned 0, removed 0
+H 455 - recommissioned 5, decommissioned 0, removed 0
+H 458 - recommissioned 1, decommissioned 0, removed 0
+H 465 - recommissioned 5, decommissioned 0, removed 0
+H 469 - recommissioned 0, decommissioned 19, removed 0
+H 470 - recommissioned 3, decommissioned 0, removed 0
+H 471 - recommissioned 1, decommissioned 0, removed 0
+H 473 - recommissioned 2, decommissioned 0, removed 0
+H 475 - recommissioned 4, decommissioned 0, removed 0
+H 477 - recommissioned 1, decommissioned 0, removed 0
+H 479 - recommissioned 0, decommissioned 33, removed 0
+H 480 - recommissioned 3, decommissioned 0, removed 0
+H 483 - recommissioned 6, decommissioned 0, removed 0
+H 484 - recommissioned 1, decommissioned 0, removed 0
+H 485 - recommissioned 2, decommissioned 0, removed 0
+H 487 - recommissioned 2, decommissioned 0, removed 0
+H 488 - recommissioned 3, decommissioned 0, removed 0
+H 491 - recommissioned 3, decommissioned 0, removed 0
+H 495 - recommissioned 3, decommissioned 0, removed 0
+H 498 - recommissioned 3, decommissioned 0, removed 0
+H 500 - recommissioned 1, decommissioned 0, removed 0
+iteration 500 - adversary controls 28.57142857142857% of the network (520/1820)
+H 504 - recommissioned 3, decommissioned 0, removed 0
+H 506 - recommissioned 3, decommissioned 0, removed 0
+H 508 - recommissioned 2, decommissioned 0, removed 0
+H 509 - recommissioned 4, decommissioned 0, removed 0
+H 510 - recommissioned 2, decommissioned 0, removed 0
+H 513 - recommissioned 4, decommissioned 0, removed 0
+H 514 - recommissioned 4, decommissioned 0, removed 0
+H 516 - recommissioned 4, decommissioned 0, removed 0
+H 523 - recommissioned 1, decommissioned 0, removed 0
+H 524 - recommissioned 2, decommissioned 0, removed 0
+H 525 - recommissioned 3, decommissioned 0, removed 0
+H 526 - recommissioned 4, decommissioned 0, removed 0
+H 530 - recommissioned 1, decommissioned 0, removed 0
+H 533 - recommissioned 0, decommissioned 41, removed 0
+H 536 - recommissioned 4, decommissioned 0, removed 0
+H 539 - recommissioned 0, decommissioned 32, removed 0
+H 540 - recommissioned 5, decommissioned 0, removed 0
+H 541 - recommissioned 6, decommissioned 0, removed 0
+H 543 - recommissioned 8, decommissioned 0, removed 0
+H 547 - recommissioned 0, decommissioned 20, removed 0
+H 550 - recommissioned 1, decommissioned 0, removed 0
+H 551 - recommissioned 4, decommissioned 0, removed 0
+H 556 - recommissioned 4, decommissioned 0, removed 0
+H 559 - recommissioned 2, decommissioned 0, removed 0
+H 561 - recommissioned 3, decommissioned 0, removed 0
+H 564 - recommissioned 0, decommissioned 24, removed 0
+H 566 - recommissioned 6, decommissioned 0, removed 0
+H 571 - recommissioned 0, decommissioned 29, removed 0
+H 574 - recommissioned 4, decommissioned 0, removed 0
+H 575 - recommissioned 1, decommissioned 0, removed 0
+H 578 - recommissioned 2, decommissioned 0, removed 0
+H 579 - recommissioned 4, decommissioned 0, removed 0
+H 581 - recommissioned 5, decommissioned 0, removed 0
+H 582 - recommissioned 3, decommissioned 0, removed 0
+H 583 - recommissioned 3, decommissioned 0, removed 0
+H 588 - recommissioned 4, decommissioned 0, removed 0
+H 590 - recommissioned 3, decommissioned 0, removed 0
+H 591 - recommissioned 0, decommissioned 22, removed 0
+H 594 - recommissioned 1, decommissioned 0, removed 0
+H 598 - recommissioned 4, decommissioned 0, removed 0
+iteration 600 - adversary controls 30.162412993039446% of the network (520/1724)
+H 603 - recommissioned 1, decommissioned 0, removed 0
+H 605 - recommissioned 7, decommissioned 0, removed 0
+H 607 - recommissioned 6, decommissioned 0, removed 0
+H 611 - recommissioned 2, decommissioned 0, removed 0
+H 627 - recommissioned 5, decommissioned 0, removed 0
+H 630 - recommissioned 1, decommissioned 0, removed 0
+H 631 - recommissioned 4, decommissioned 0, removed 0
+H 633 - recommissioned 1, decommissioned 0, removed 0
+H 635 - recommissioned 5, decommissioned 0, removed 0
+H 636 - recommissioned 9, decommissioned 0, removed 0
+H 638 - recommissioned 4, decommissioned 0, removed 0
+H 641 - recommissioned 0, decommissioned 28, removed 0
+H 642 - recommissioned 8, decommissioned 0, removed 0
+H 643 - recommissioned 2, decommissioned 0, removed 0
+H 644 - recommissioned 8, decommissioned 0, removed 0
+H 646 - recommissioned 8, decommissioned 0, removed 0
+H 648 - recommissioned 6, decommissioned 0, removed 0
+H 649 - recommissioned 0, decommissioned 27, removed 0
+H 652 - recommissioned 8, decommissioned 0, removed 0
+H 656 - recommissioned 10, decommissioned 0, removed 0
+H 658 - recommissioned 8, decommissioned 0, removed 0
+H 659 - recommissioned 0, decommissioned 25, removed 0
+H 663 - recommissioned 6, decommissioned 0, removed 0
+H 666 - recommissioned 0, decommissioned 31, removed 0
+H 667 - recommissioned 0, decommissioned 33, removed 0
+H 668 - recommissioned 9, decommissioned 0, removed 0
+H 673 - recommissioned 0, decommissioned 19, removed 0
+H 678 - recommissioned 7, decommissioned 0, removed 0
+H 679 - recommissioned 0, decommissioned 20, removed 0
+H 680 - recommissioned 8, decommissioned 0, removed 0
+H 684 - recommissioned 4, decommissioned 0, removed 0
+H 686 - recommissioned 7, decommissioned 0, removed 0
+H 689 - recommissioned 5, decommissioned 0, removed 0
+H 693 - recommissioned 0, decommissioned 13, removed 0
+H 695 - recommissioned 7, decommissioned 0, removed 0
+H 697 - recommissioned 7, decommissioned 0, removed 0
+H 699 - recommissioned 7, decommissioned 0, removed 0
+iteration 700 - adversary controls 31.668696711327648% of the network (520/1642)
+H 702 - recommissioned 7, decommissioned 0, removed 0
+H 705 - recommissioned 0, decommissioned 35, removed 0
+H 710 - recommissioned 6, decommissioned 0, removed 0
+H 718 - recommissioned 4, decommissioned 0, removed 0
+H 719 - recommissioned 0, decommissioned 26, removed 0
+H 725 - recommissioned 3, decommissioned 0, removed 0
+H 728 - recommissioned 5, decommissioned 0, removed 0
+H 733 - recommissioned 7, decommissioned 0, removed 0
+H 740 - recommissioned 8, decommissioned 0, removed 0
+H 741 - recommissioned 5, decommissioned 0, removed 0
+H 743 - recommissioned 5, decommissioned 0, removed 0
+H 746 - recommissioned 0, decommissioned 32, removed 0
+H 747 - recommissioned 7, decommissioned 0, removed 0
+H 748 - recommissioned 11, decommissioned 0, removed 0
+H 751 - recommissioned 0, decommissioned 30, removed 0
+H 752 - recommissioned 9, decommissioned 0, removed 0
+H 757 - recommissioned 5, decommissioned 0, removed 0
+H 759 - recommissioned 8, decommissioned 0, removed 0
+H 761 - recommissioned 0, decommissioned 16, removed 0
+H 763 - recommissioned 0, decommissioned 11, removed 0
+H 765 - recommissioned 6, decommissioned 0, removed 0
+H 766 - recommissioned 4, decommissioned 0, removed 0
+H 769 - recommissioned 0, decommissioned 17, removed 0
+H 772 - recommissioned 0, decommissioned 18, removed 0
+H 775 - recommissioned 0, decommissioned 15, removed 0
+H 778 - recommissioned 10, decommissioned 0, removed 0
+H 781 - recommissioned 0, decommissioned 29, removed 0
+H 789 - recommissioned 12, decommissioned 0, removed 0
+H 791 - recommissioned 13, decommissioned 0, removed 0
+H 792 - recommissioned 11, decommissioned 0, removed 0
+H 793 - recommissioned 12, decommissioned 0, removed 0
+H 795 - recommissioned 0, decommissioned 27, removed 0
+H 799 - recommissioned 4, decommissioned 0, removed 0
+iteration 800 - adversary controls 34.009156311314584% of the network (520/1529)
+H 801 - recommissioned 0, decommissioned 15, removed 0
+H 802 - recommissioned 0, decommissioned 22, removed 0
+H 803 - recommissioned 8, decommissioned 0, removed 0
+H 810 - recommissioned 11, decommissioned 0, removed 0
+H 828 - recommissioned 0, decommissioned 26, removed 0
+H 833 - recommissioned 5, decommissioned 0, removed 0
+H 836 - recommissioned 9, decommissioned 0, removed 0
+H 841 - recommissioned 8, decommissioned 0, removed 0
+H 843 - recommissioned 11, decommissioned 0, removed 0
+H 845 - recommissioned 9, decommissioned 0, removed 0
+H 850 - recommissioned 0, decommissioned 17, removed 0
+H 852 - recommissioned 11, decommissioned 0, removed 0
+H 856 - recommissioned 14, decommissioned 0, removed 0
+H 863 - recommissioned 0, decommissioned 12, removed 0
+H 865 - recommissioned 0, decommissioned 20, removed 0
+H 870 - recommissioned 0, decommissioned 25, removed 0
+H 871 - recommissioned 0, decommissioned 26, removed 0
+H 874 - recommissioned 0, decommissioned 28, removed 0
+H 883 - recommissioned 12, decommissioned 0, removed 0
+H 885 - recommissioned 0, decommissioned 20, removed 0
+H 888 - recommissioned 18, decommissioned 0, removed 0
+H 890 - recommissioned 14, decommissioned 0, removed 0
+H 891 - recommissioned 17, decommissioned 0, removed 0
+H 892 - recommissioned 0, decommissioned 9, removed 0
+H 900 - recommissioned 0, decommissioned 25, removed 0
+iteration 900 - adversary controls 36.593947923997185% of the network (520/1421)
+H 903 - recommissioned 0, decommissioned 14, removed 0
+H 905 - recommissioned 0, decommissioned 23, removed 0
+H 906 - recommissioned 6, decommissioned 0, removed 0
+H 909 - recommissioned 15, decommissioned 0, removed 0
+H 911 - recommissioned 12, decommissioned 0, removed 0
+H 912 - recommissioned 13, decommissioned 0, removed 0
+H 913 - recommissioned 0, decommissioned 16, removed 0
+H 916 - recommissioned 17, decommissioned 0, removed 0
+H 918 - recommissioned 19, decommissioned 0, removed 0
+H 920 - recommissioned 11, decommissioned 0, removed 0
+H 927 - recommissioned 17, decommissioned 0, removed 0
+H 931 - recommissioned 0, decommissioned 13, removed 0
+H 932 - recommissioned 0, decommissioned 14, removed 0
+H 936 - recommissioned 9, decommissioned 0, removed 0
+H 937 - recommissioned 0, decommissioned 14, removed 0
+H 952 - recommissioned 0, decommissioned 8, removed 0
+H 953 - recommissioned 0, decommissioned 5, removed 0
+H 957 - recommissioned 0, decommissioned 28, removed 0
+H 959 - recommissioned 0, decommissioned 22, removed 0
+H 962 - recommissioned 0, decommissioned 23, removed 0
+H 965 - recommissioned 0, decommissioned 12, removed 0
+H 967 - recommissioned 0, decommissioned 27, removed 0
+H 969 - recommissioned 0, decommissioned 24, removed 0
+H 974 - recommissioned 0, decommissioned 22, removed 0
+H 976 - recommissioned 0, decommissioned 5, removed 0
+H 982 - recommissioned 0, decommissioned 22, removed 0
+H 987 - recommissioned 0, decommissioned 12, removed 0
+H 994 - recommissioned 0, decommissioned 10, removed 0
+H 997 - recommissioned 0, decommissioned 8, removed 0
+iteration 1000 - adversary controls 42.13938411669368% of the network (520/1234)
+H 1005 - recommissioned 0, decommissioned 23, removed 0
+H 1006 - recommissioned 0, decommissioned 21, removed 0
+H 1007 - recommissioned 15, decommissioned 0, removed 0
+H 1012 - recommissioned 20, decommissioned 0, removed 0
+H 1017 - recommissioned 11, decommissioned 0, removed 0
+H 1028 - recommissioned 18, decommissioned 0, removed 0
+H 1030 - recommissioned 14, decommissioned 0, removed 0
+H 1034 - recommissioned 0, decommissioned 13, removed 0
+H 1039 - recommissioned 0, decommissioned 15, removed 0
+H 1042 - recommissioned 0, decommissioned 22, removed 0
+H 1045 - recommissioned 20, decommissioned 0, removed 0
+H 1054 - recommissioned 0, decommissioned 1, removed 0
+H 1055 - recommissioned 0, decommissioned 21, removed 0
+H 1061 - recommissioned 0, decommissioned 17, removed 0
+H 1063 - recommissioned 14, decommissioned 0, removed 0
+H 1067 - recommissioned 0, decommissioned 4, removed 0
+H 1068 - recommissioned 15, decommissioned 0, removed 0
+H 1077 - recommissioned 20, decommissioned 0, removed 0
+H 1078 - recommissioned 0, decommissioned 23, removed 0
+H 1082 - recommissioned 0, decommissioned 11, removed 0
+H 1085 - recommissioned 16, decommissioned 0, removed 0
+H 1089 - recommissioned 0, decommissioned 10, removed 0
+H 1095 - recommissioned 0, decommissioned 12, removed 0
+H 1096 - recommissioned 0, decommissioned 19, removed 0
+H 1097 - recommissioned 0, decommissioned 16, removed 0
+H 1098 - recommissioned 0, decommissioned 13, removed 0
+H 1099 - recommissioned 0, decommissioned 2, removed 0
+H 1100 - recommissioned 0, decommissioned 13, removed 0
+iteration 1100 - adversary controls 44.48246364414029% of the network (520/1169)
+H 1103 - recommissioned 0, decommissioned 7, removed 0
+H 1113 - recommissioned 0, decommissioned 8, removed 0
+H 1129 - recommissioned 0, decommissioned 21, removed 0
+H 1135 - recommissioned 0, decommissioned 8, removed 0
+H 1136 - recommissioned 0, decommissioned 20, removed 0
+H 1139 - recommissioned 0, decommissioned 23, removed 0
+H 1141 - recommissioned 0, decommissioned 13, removed 0
+H 1148 - recommissioned 0, decommissioned 10, removed 0
+H 1161 - recommissioned 20, decommissioned 0, removed 0
+H 1169 - recommissioned 0, decommissioned 20, removed 0
+H 1177 - recommissioned 0, decommissioned 7, removed 0
+H 1179 - recommissioned 13, decommissioned 0, removed 0
+H 1182 - recommissioned 18, decommissioned 0, removed 0
+H 1183 - recommissioned 0, decommissioned 8, removed 0
+H 1184 - recommissioned 0, decommissioned 18, removed 0
+H 1186 - recommissioned 0, decommissioned 21, removed 0
+H 1187 - recommissioned 0, decommissioned 20, removed 0
+iteration 1200 - adversary controls 49.24242424242424% of the network (520/1056)
+H 1201 - recommissioned 0, decommissioned 7, removed 0
+H 1203 - recommissioned 0, decommissioned 12, removed 0
+H 1205 - recommissioned 0, decommissioned 8, removed 0
+H 1206 - recommissioned 0, decommissioned 12, removed 0
+H 1213 - recommissioned 0, decommissioned 5, removed 0
+H 1215 - recommissioned 0, decommissioned 9, removed 0
+H 1217 - recommissioned 0, decommissioned 5, removed 0
+H 1219 - recommissioned 0, decommissioned 13, removed 0
+H 1220 - recommissioned 0, decommissioned 8, removed 0
+H 1228 - recommissioned 0, decommissioned 10, removed 0
+H 1231 - recommissioned 0, decommissioned 11, removed 0
+H 1232 - recommissioned 0, decommissioned 3, removed 0
+H 1235 - recommissioned 0, decommissioned 9, removed 0
+H 1237 - recommissioned 0, decommissioned 6, removed 0
+H 1239 - recommissioned 0, decommissioned 6, removed 0
+H 1242 - recommissioned 0, decommissioned 6, removed 0
+H 1243 - recommissioned 0, decommissioned 3, removed 0
+H 1244 - recommissioned 0, decommissioned 13, removed 0
+H 1258 - recommissioned 0, decommissioned 16, removed 0
+H 1266 - recommissioned 0, decommissioned 6, removed 0
+H 1267 - recommissioned 0, decommissioned 6, removed 0
+H 1269 - recommissioned 0, decommissioned 2, removed 0
+H 1270 - recommissioned 0, decommissioned 4, removed 0
+H 1279 - recommissioned 0, decommissioned 8, removed 0
+H 1281 - recommissioned 0, decommissioned 9, removed 0
+H 1282 - recommissioned 0, decommissioned 12, removed 0
+H 1285 - recommissioned 0, decommissioned 11, removed 0
+H 1291 - recommissioned 0, decommissioned 5, removed 0
+H 1292 - recommissioned 0, decommissioned 5, removed 0
+H 1296 - recommissioned 0, decommissioned 6, removed 0
+H 1300 - recommissioned 0, decommissioned 8, removed 0
+iteration 1300 - adversary controls 62.95399515738499% of the network (520/826)
+H 1302 - recommissioned 0, decommissioned 11, removed 0
+H 1305 - recommissioned 0, decommissioned 9, removed 0
+H 1306 - recommissioned 0, decommissioned 15, removed 0
+H 1313 - recommissioned 0, decommissioned 5, removed 0
+H 1314 - recommissioned 0, decommissioned 1, removed 0
+H 1315 - recommissioned 0, decommissioned 8, removed 0
+H 1317 - recommissioned 0, decommissioned 2, removed 0
+H 1323 - recommissioned 0, decommissioned 7, removed 0
+H 1324 - recommissioned 0, decommissioned 5, removed 0
+H 1326 - recommissioned 0, decommissioned 6, removed 0
+H 1331 - recommissioned 0, decommissioned 6, removed 0
+H 1339 - recommissioned 0, decommissioned 7, removed 0
+H 1342 - recommissioned 0, decommissioned 7, removed 0
+H 1345 - recommissioned 0, decommissioned 5, removed 0
+H 1348 - recommissioned 0, decommissioned 2, removed 0
+H 1373 - recommissioned 0, decommissioned 2, removed 0
+H 1379 - recommissioned 0, decommissioned 5, removed 0
+H 1380 - recommissioned 0, decommissioned 1, removed 0
+H 1381 - recommissioned 0, decommissioned 2, removed 0
+H 1382 - recommissioned 0, decommissioned 11, removed 0
+H 1384 - recommissioned 0, decommissioned 7, removed 0
+H 1385 - recommissioned 0, decommissioned 1, removed 0
+H 1390 - recommissioned 0, decommissioned 6, removed 0
+H 1391 - recommissioned 0, decommissioned 0, removed 1
+iteration 1400 - adversary controls 72.32267037552155% of the network (520/719)
+H 1401 - recommissioned 0, decommissioned 6, removed 0
+H 1402 - recommissioned 0, decommissioned 4, removed 0
+H 1410 - recommissioned 0, decommissioned 0, removed 1
+H 1413 - recommissioned 0, decommissioned 3, removed 0
+H 1421 - recommissioned 0, decommissioned 0, removed 1
+H 1433 - recommissioned 0, decommissioned 0, removed 1
+H 1434 - recommissioned 0, decommissioned 2, removed 0
+H 1435 - recommissioned 0, decommissioned 2, removed 0
+H 1437 - recommissioned 0, decommissioned 0, removed 2
+H 1447 - recommissioned 0, decommissioned 3, removed 0
+H 1449 - recommissioned 0, decommissioned 0, removed 1
+H 1453 - recommissioned 0, decommissioned 0, removed 1
+H 1454 - recommissioned 0, decommissioned 0, removed 1
+H 1458 - recommissioned 0, decommissioned 0, removed 1
+H 1466 - recommissioned 0, decommissioned 4, removed 0
+H 1476 - recommissioned 0, decommissioned 1, removed 0
+H 1478 - recommissioned 0, decommissioned 4, removed 0
+H 1483 - recommissioned 0, decommissioned 5, removed 0
+iteration 1500 - adversary controls 75.69141193595343% of the network (520/687)
+H 1501 - recommissioned 0, decommissioned 0, removed 1
+H 1505 - recommissioned 0, decommissioned 5, removed 0
+H 1509 - recommissioned 0, decommissioned 5, removed 0
+H 1511 - recommissioned 0, decommissioned 7, removed 0
+H 1514 - recommissioned 0, decommissioned 5, removed 0
+H 1517 - recommissioned 0, decommissioned 0, removed 1
+H 1521 - recommissioned 0, decommissioned 0, removed 1
+H 1529 - recommissioned 0, decommissioned 3, removed 0
+H 1531 - recommissioned 0, decommissioned 0, removed 1
+H 1537 - recommissioned 0, decommissioned 0, removed 1
+H 1550 - recommissioned 0, decommissioned 0, removed 1
+H 1552 - recommissioned 0, decommissioned 0, removed 2
+H 1560 - recommissioned 0, decommissioned 0, removed 1
+H 1561 - recommissioned 0, decommissioned 0, removed 1
+H 1562 - recommissioned 0, decommissioned 0, removed 1
+H 1563 - recommissioned 0, decommissioned 0, removed 1
+H 1565 - recommissioned 0, decommissioned 0, removed 1
+H 1567 - recommissioned 0, decommissioned 0, removed 1
+H 1568 - recommissioned 0, decommissioned 0, removed 2
+H 1570 - recommissioned 0, decommissioned 0, removed 1
+H 1576 - recommissioned 0, decommissioned 0, removed 2
+H 1577 - recommissioned 0, decommissioned 0, removed 2
+H 1579 - recommissioned 0, decommissioned 0, removed 2
+H 1580 - recommissioned 0, decommissioned 0, removed 1
+H 1581 - recommissioned 0, decommissioned 0, removed 3
+H 1582 - recommissioned 0, decommissioned 0, removed 2
+H 1585 - recommissioned 0, decommissioned 0, removed 1
+H 1590 - recommissioned 0, decommissioned 0, removed 1
+H 1591 - recommissioned 0, decommissioned 0, removed 1
+H 1592 - recommissioned 0, decommissioned 0, removed 1
+H 1593 - recommissioned 0, decommissioned 0, removed 1
+H 1596 - recommissioned 0, decommissioned 0, removed 1
+H 1597 - recommissioned 0, decommissioned 0, removed 2
+H 1598 - recommissioned 0, decommissioned 0, removed 1
+H 1599 - recommissioned 0, decommissioned 1, removed 0
+H 1600 - recommissioned 0, decommissioned 2, removed 0
+iteration 1600 - adversary controls 78.78787878787878% of the network (520/660)
+H 1605 - recommissioned 0, decommissioned 0, removed 3
+H 1606 - recommissioned 0, decommissioned 0, removed 1
+H 1607 - recommissioned 0, decommissioned 1, removed 0
+H 1609 - recommissioned 0, decommissioned 2, removed 0
+H 1610 - recommissioned 0, decommissioned 3, removed 0
+H 1611 - recommissioned 0, decommissioned 0, removed 2
+H 1612 - recommissioned 0, decommissioned 0, removed 3
+H 1615 - recommissioned 0, decommissioned 0, removed 1
+H 1616 - recommissioned 0, decommissioned 0, removed 1
+H 1619 - recommissioned 0, decommissioned 0, removed 3
+H 1620 - recommissioned 0, decommissioned 0, removed 1
+H 1621 - recommissioned 0, decommissioned 0, removed 1
+H 1622 - recommissioned 0, decommissioned 0, removed 2
+H 1623 - recommissioned 0, decommissioned 0, removed 1
+H 1624 - recommissioned 0, decommissioned 0, removed 1
+H 1625 - recommissioned 0, decommissioned 4, removed 0
+H 1626 - recommissioned 0, decommissioned 0, removed 1
+H 1629 - recommissioned 0, decommissioned 0, removed 1
+H 1630 - recommissioned 0, decommissioned 0, removed 1
+H 1631 - recommissioned 0, decommissioned 0, removed 1
+H 1634 - recommissioned 0, decommissioned 0, removed 3
+H 1636 - recommissioned 0, decommissioned 0, removed 1
+H 1644 - recommissioned 0, decommissioned 0, removed 1
+H 1645 - recommissioned 0, decommissioned 0, removed 1
+H 1647 - recommissioned 0, decommissioned 0, removed 2
+H 1648 - recommissioned 0, decommissioned 0, removed 2
+H 1651 - recommissioned 0, decommissioned 0, removed 1
+H 1652 - recommissioned 0, decommissioned 0, removed 1
+H 1653 - recommissioned 0, decommissioned 0, removed 1
+H 1654 - recommissioned 0, decommissioned 0, removed 2
+H 1655 - recommissioned 0, decommissioned 0, removed 1
+H 1656 - recommissioned 0, decommissioned 0, removed 1
+H 1657 - recommissioned 0, decommissioned 0, removed 2
+H 1658 - recommissioned 0, decommissioned 0, removed 3
+H 1660 - recommissioned 0, decommissioned 0, removed 1
+H 1663 - recommissioned 0, decommissioned 0, removed 2
+H 1664 - recommissioned 0, decommissioned 0, removed 1
+H 1665 - recommissioned 0, decommissioned 0, removed 1
+H 1666 - recommissioned 0, decommissioned 0, removed 1
+H 1668 - recommissioned 0, decommissioned 1, removed 0
+H 1673 - recommissioned 0, decommissioned 0, removed 2
+H 1674 - recommissioned 0, decommissioned 0, removed 1
+H 1675 - recommissioned 0, decommissioned 0, removed 2
+H 1676 - recommissioned 0, decommissioned 0, removed 1
+H 1677 - recommissioned 0, decommissioned 0, removed 4
+H 1678 - recommissioned 0, decommissioned 0, removed 3
+H 1679 - recommissioned 0, decommissioned 0, removed 1
+H 1680 - recommissioned 0, decommissioned 0, removed 2
+H 1681 - recommissioned 0, decommissioned 0, removed 3
+H 1682 - recommissioned 0, decommissioned 0, removed 1
+H 1684 - recommissioned 0, decommissioned 0, removed 3
+H 1685 - recommissioned 0, decommissioned 0, removed 1
+H 1688 - recommissioned 0, decommissioned 0, removed 1
+H 1689 - recommissioned 0, decommissioned 0, removed 2
+H 1690 - recommissioned 0, decommissioned 0, removed 2
+H 1691 - recommissioned 0, decommissioned 0, removed 1
+H 1693 - recommissioned 0, decommissioned 0, removed 4
+H 1694 - recommissioned 0, decommissioned 0, removed 2
+H 1695 - recommissioned 0, decommissioned 0, removed 1
+H 1696 - recommissioned 0, decommissioned 0, removed 2
+H 1697 - recommissioned 0, decommissioned 0, removed 2
+H 1698 - recommissioned 0, decommissioned 0, removed 2
+H 1699 - recommissioned 0, decommissioned 0, removed 1
+H 1700 - recommissioned 0, decommissioned 0, removed 2
+iteration 1700 - adversary controls 80.12326656394453% of the network (520/649)
+adversary controls 80.12326656394453% of the network (520/649)
+Attack 1: 585/1171
+Attack 2: 124/175
+decom snodes: 1292
+removed snodes: 59
+cnt_algorithm_wrong: 0
+H 207 - pulse quorum (predict for H 208): [1851, 82, 1684, 53, 1993, 1561, 314, 438, 494, 1383, 158, 239]  Success/Total: 1/1, decommed 14, removed 0
+H 208 - pulse quorum (actual  for H 208): [1851, 82, 1684, 53, 1993, 1561, 314, 438, 494, 1383, 158, 239]
+H 274 - pulse quorum (predict for H 275): [845, 1113, 1116, 367, 315, 415, 215, 1720, 11, 1372, 389, 139]  Success/Total: 2/2, decommed 22, removed 0
+H 275 - pulse quorum (actual  for H 275): [845, 1113, 1116, 367, 315, 415, 215, 1720, 11, 1372, 389, 139]
+H 331 - pulse quorum (predict for H 332): [541, 1810, 270, 500, 330, 140, 256, 386, 1506, 328, 4, 1257]  Success/Total: 3/3, decommed 22, removed 0
+H 332 - pulse quorum (actual  for H 332): [541, 1810, 270, 500, 330, 140, 256, 386, 1506, 328, 4, 1257]
+H 342 - pulse quorum (predict for H 343): [230, 258, 376, 1590, 349, 628, 492, 485, 785, 1195, 359, 120]  Success/Total: 4/4, decommed 17, removed 0
+H 343 - pulse quorum (actual  for H 343): [230, 258, 376, 1590, 349, 628, 492, 485, 785, 1195, 359, 120]
+H 366 - pulse quorum (predict for H 367): [1461, 269, 450, 1412, 421, 518, 129, 954, 826, 159, 1001, 248]  Success/Total: 5/5, decommed 29, removed 0
+H 367 - pulse quorum (actual  for H 367): [1461, 269, 450, 1412, 421, 518, 129, 954, 826, 159, 1001, 248]
+H 376 - pulse quorum (predict for H 377): [44, 231, 384, 315, 510, 351, 441, 375, 568, 1560, 856, 1235]  Success/Total: 6/6, decommed 29, removed 0
+H 377 - pulse quorum (actual  for H 377): [44, 231, 384, 315, 510, 351, 441, 375, 568, 1560, 856, 1235]
+H 433 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 6/7
+H 444 - pulse quorum (predict for H 445): [914, 179, 481, 1092, 391, 362, 235, 429, 1257, 334, 35, 223]  Success/Total: 7/8, decommed 26, removed 0
+H 445 - pulse quorum (actual  for H 445): [914, 179, 481, 1092, 391, 362, 235, 429, 1257, 334, 35, 223]
+H 468 - pulse quorum (predict for H 469): [695, 306, 67, 311, 1183, 77, 331, 1374, 1955, 617, 60, 233]  Success/Total: 8/9, decommed 19, removed 0
+H 469 - pulse quorum (actual  for H 469): [695, 306, 67, 311, 1183, 77, 331, 1374, 1955, 617, 60, 233]
+H 478 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 8/10
+H 532 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 8/11
+H 538 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 8/12
+H 546 - pulse quorum (predict for H 547): [1795, 929, 6, 595, 17, 57, 55, 311, 760, 546, 264, 48]       Success/Total: 9/13, decommed 20, removed 0
+H 547 - pulse quorum (actual  for H 547): [1795, 929, 6, 595, 17, 57, 55, 311, 760, 546, 264, 48]     
+H 563 - pulse quorum (predict for H 564): [1927, 114, 325, 1022, 341, 423, 401, 1350, 484, 1109, 390, 738]  Success/Total: 10/14, decommed 24, removed 0
+H 564 - pulse quorum (predict for H 565) is already controlled by attackers
+H 564 - pulse quorum (actual  for H 564): [1927, 114, 325, 1022, 341, 423, 401, 1350, 484, 1109, 390, 738]
+H 570 - pulse quorum (predict for H 571): [31, 71, 346, 263, 334, 1000, 121, 289, 50, 1334, 597, 225]   Success/Total: 11/15, decommed 29, removed 0
+H 571 - pulse quorum (actual  for H 571): [31, 71, 346, 263, 334, 1000, 121, 289, 50, 1334, 597, 225] 
+H 590 - pulse quorum (predict for H 591): [1680, 211, 13, 1803, 1412, 364, 406, 438, 393, 727, 1223, 416]  Success/Total: 12/16, decommed 22, removed 0
+H 591 - pulse quorum (actual  for H 591): [1680, 211, 13, 1803, 1412, 364, 406, 438, 393, 727, 1223, 416]
+H 640 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 12/17
+H 648 - pulse quorum (predict for H 649): [1315, 386, 443, 70, 699, 435, 1931, 1316, 214, 412, 1792, 232]  Success/Total: 13/18, decommed 27, removed 0
+H 649 - pulse quorum (actual  for H 649): [1315, 386, 443, 70, 699, 435, 1931, 1316, 214, 412, 1792, 232]
+H 658 - pulse quorum (predict for H 659): [474, 304, 1049, 1709, 448, 436, 164, 1216, 311, 245, 1785, 191]  Success/Total: 14/19, decommed 25, removed 0
+H 659 - pulse quorum (actual  for H 659): [474, 304, 1049, 1709, 448, 436, 164, 1216, 311, 245, 1785, 191]
+H 665 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 14/20
+H 666 - pulse quorum (predict for H 667): [1996, 901, 228, 389, 920, 434, 24, 1440, 81, 59, 509, 361]   Success/Total: 15/21, decommed 33, removed 0
+H 667 - pulse quorum (actual  for H 667): [1996, 901, 228, 389, 920, 434, 24, 1440, 81, 59, 509, 361] 
+H 672 - pulse quorum (predict for H 673): [244, 1594, 294, 286, 758, 1735, 992, 147, 93, 513, 43, 41]   Success/Total: 16/22, decommed 19, removed 0
+H 673 - pulse quorum (actual  for H 673): [244, 1594, 294, 286, 758, 1735, 992, 147, 93, 513, 43, 41] 
+H 678 - pulse quorum (predict for H 679): [922, 77, 500, 307, 1206, 1814, 256, 61, 424, 201, 373, 391]  Success/Total: 17/23, decommed 20, removed 0
+H 679 - pulse quorum (actual  for H 679): [922, 77, 500, 307, 1206, 1814, 256, 61, 424, 201, 373, 391]
+H 692 - pulse quorum (predict for H 693): [175, 56, 358, 1373, 549, 407, 1897, 212, 274, 133, 736, 455]  Success/Total: 18/24, decommed 13, removed 0
+H 693 - pulse quorum (actual  for H 693): [175, 56, 358, 1373, 549, 407, 1897, 212, 274, 133, 736, 455]
+H 704 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 18/25
+H 718 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 18/26
+H 745 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 18/27
+H 750 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 18/28
+H 760 - pulse quorum (predict for H 761): [1542, 460, 590, 222, 1235, 441, 354, 1246, 260, 500, 403, 1541]  Success/Total: 19/29, decommed 16, removed 0
+H 761 - pulse quorum (actual  for H 761): [1542, 460, 590, 222, 1235, 441, 354, 1246, 260, 500, 403, 1541]
+H 762 - pulse quorum (predict for H 763): [709, 338, 1848, 169, 248, 483, 1995, 377, 809, 417, 223, 1984]  Success/Total: 20/30, decommed 11, removed 0
+H 763 - pulse quorum (actual  for H 763): [709, 338, 1848, 169, 248, 483, 1995, 377, 809, 417, 223, 1984]
+H 768 - pulse quorum (predict for H 769): [170, 479, 33, 1101, 488, 75, 1217, 477, 1706, 9, 71, 945]    Success/Total: 21/31, decommed 17, removed 0
+H 769 - pulse quorum (actual  for H 769): [170, 479, 33, 1101, 488, 75, 1217, 477, 1706, 9, 71, 945]  
+H 771 - pulse quorum (predict for H 772): [1574, 95, 122, 1459, 207, 1142, 194, 487, 1831, 453, 875, 348]  Success/Total: 22/32, decommed 18, removed 0
+H 772 - pulse quorum (actual  for H 772): [1574, 95, 122, 1459, 207, 1142, 194, 487, 1831, 453, 875, 348]
+H 774 - pulse quorum (predict for H 775): [940, 251, 555, 455, 1820, 22, 0, 92, 1790, 185, 482, 1448]   Success/Total: 23/33, decommed 15, removed 0
+H 775 - pulse quorum (actual  for H 775): [940, 251, 555, 455, 1820, 22, 0, 92, 1790, 185, 482, 1448] 
+H 780 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 23/34
+H 794 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 23/35
+H 800 - pulse quorum (predict for H 801): [166, 1514, 1326, 158, 206, 6, 1551, 124, 205, 448, 1564, 439]  Success/Total: 24/36, decommed 15, removed 0
+H 801 - pulse quorum (predict for H 802): [1611, 275, 119, 843, 1635, 491, 492, 127, 296, 1106, 1332, 96]  Success/Total: 25/37, decommed 22, removed 0
+H 802 - pulse quorum (actual  for H 802): [1611, 275, 119, 843, 1635, 491, 492, 127, 296, 1106, 1332, 96]
+H 827 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 25/38
+H 849 - pulse quorum (predict for H 850): [867, 103, 504, 509, 484, 511, 239, 960, 959, 95, 1037, 1351]  Success/Total: 26/39, decommed 17, removed 0
+H 850 - pulse quorum (actual  for H 850): [867, 103, 504, 509, 484, 511, 239, 960, 959, 95, 1037, 1351]
+H 862 - pulse quorum (predict for H 863): [1764, 854, 510, 135, 661, 491, 1201, 342, 188, 1964, 456, 351]  Success/Total: 27/40, decommed 12, removed 0
+H 863 - pulse quorum (actual  for H 863): [1764, 854, 510, 135, 661, 491, 1201, 342, 188, 1964, 456, 351]
+H 864 - pulse quorum (predict for H 865): [423, 416, 233, 615, 179, 140, 381, 497, 102, 394, 1539, 1036]  Success/Total: 28/41, decommed 20, removed 0
+H 865 - pulse quorum (actual  for H 865): [423, 416, 233, 615, 179, 140, 381, 497, 102, 394, 1539, 1036]
+H 869 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 28/42
+H 870 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 28/43
+H 873 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 28/44
+H 876 - pulse quorum (predict for H 877) is already controlled by attackers
+H 884 - pulse quorum (predict for H 885): [935, 246, 1298, 1646, 362, 136, 1191, 198, 705, 386, 243, 473]  Success/Total: 29/45, decommed 20, removed 0
+H 885 - pulse quorum (actual  for H 885): [935, 246, 1298, 1646, 362, 136, 1191, 198, 705, 386, 243, 473]
+H 891 - pulse quorum (predict for H 892): [29, 259, 1396, 1681, 345, 306, 415, 422, 732, 517, 213, 1811]  Success/Total: 30/46, decommed 9, removed 0
+H 892 - pulse quorum (actual  for H 892): [29, 259, 1396, 1681, 345, 306, 415, 422, 732, 517, 213, 1811]
+H 899 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 30/47
+H 902 - pulse quorum (predict for H 903): [1365, 1240, 501, 303, 252, 922, 39, 424, 318, 299, 1902, 326]  Success/Total: 31/48, decommed 14, removed 0
+H 903 - pulse quorum (predict for H 904) is already controlled by attackers
+H 903 - pulse quorum (actual  for H 903): [1365, 1240, 501, 303, 252, 922, 39, 424, 318, 299, 1902, 326]
+H 904 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 31/49
+H 912 - pulse quorum (predict for H 913): [751, 408, 584, 312, 54, 1168, 57, 482, 1103, 1303, 365, 157]  Success/Total: 32/50, decommed 16, removed 0
+H 913 - pulse quorum (actual  for H 913): [751, 408, 584, 312, 54, 1168, 57, 482, 1103, 1303, 365, 157]
+H 930 - pulse quorum (predict for H 931): [478, 502, 195, 178, 1386, 1990, 63, 294, 383, 248, 1733, 1416]  Success/Total: 33/51, decommed 13, removed 0
+H 931 - pulse quorum (predict for H 932): [396, 1148, 488, 1512, 331, 649, 286, 179, 494, 946, 506, 385]  Success/Total: 34/52, decommed 14, removed 0
+H 932 - pulse quorum (actual  for H 932): [396, 1148, 488, 1512, 331, 649, 286, 179, 494, 946, 506, 385]
+H 936 - pulse quorum (predict for H 937): [1895, 472, 184, 112, 287, 1234, 131, 275, 664, 45, 512, 20]  Success/Total: 35/53, decommed 14, removed 0
+H 937 - pulse quorum (actual  for H 937): [1895, 472, 184, 112, 287, 1234, 131, 275, 664, 45, 512, 20]
+H 939 - pulse quorum (predict for H 940) is already controlled by attackers
+H 951 - pulse quorum (predict for H 952): [1656, 74, 99, 498, 14, 114, 1185, 873, 1143, 1488, 273, 448]  Success/Total: 36/54, decommed 8, removed 0
+H 952 - pulse quorum (predict for H 953): [1081, 354, 465, 1038, 192, 72, 674, 47, 1853, 156, 53, 1818]  Success/Total: 37/55, decommed 5, removed 0
+H 953 - pulse quorum (actual  for H 953): [1081, 354, 465, 1038, 192, 72, 674, 47, 1853, 156, 53, 1818]
+H 956 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 37/56
+H 958 - pulse quorum (predict for H 959): [321, 149, 993, 414, 27, 339, 376, 1383, 496, 258, 138, 172]  Success/Total: 38/57, decommed 22, removed 0
+H 959 - pulse quorum (actual  for H 959): [321, 149, 993, 414, 27, 339, 376, 1383, 496, 258, 138, 172]
+H 961 - pulse quorum (predict for H 962): [218, 201, 774, 174, 1181, 269, 409, 225, 351, 1100, 265, 592]  Success/Total: 39/58, decommed 23, removed 0
+H 962 - pulse quorum (actual  for H 962): [218, 201, 774, 174, 1181, 269, 409, 225, 351, 1100, 265, 592]
+H 964 - pulse quorum (predict for H 965): [1035, 1369, 353, 1836, 202, 69, 430, 429, 1939, 55, 1367, 21]  Success/Total: 40/59, decommed 12, removed 0
+H 965 - pulse quorum (actual  for H 965): [1035, 1369, 353, 1836, 202, 69, 430, 429, 1939, 55, 1367, 21]
+H 966 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 40/60
+H 968 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 40/61
+H 973 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 40/62
+H 975 - pulse quorum (predict for H 976): [223, 470, 302, 226, 763, 391, 493, 1040, 1495, 283, 1786, 86]  Success/Total: 41/63, decommed 5, removed 0
+H 976 - pulse quorum (actual  for H 976): [223, 470, 302, 226, 763, 391, 493, 1040, 1495, 283, 1786, 86]
+H 978 - pulse quorum (predict for H 979) is already controlled by attackers
+H 981 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 41/64
+H 986 - pulse quorum (predict for H 987): [32, 220, 1341, 392, 84, 1697, 325, 157, 1935, 366, 1856, 395]  Success/Total: 42/65, decommed 12, removed 0
+H 987 - pulse quorum (actual  for H 987): [32, 220, 1341, 392, 84, 1697, 325, 157, 1935, 366, 1856, 395]
+H 993 - pulse quorum (predict for H 994): [348, 89, 326, 73, 939, 98, 1055, 291, 675, 310, 1041, 167]   Success/Total: 43/66, decommed 10, removed 0
+H 994 - pulse quorum (actual  for H 994): [348, 89, 326, 73, 939, 98, 1055, 291, 675, 310, 1041, 167] 
+H 996 - pulse quorum (predict for H 997): [1399, 1759, 410, 660, 10, 505, 1751, 507, 812, 300, 350, 49]  Success/Total: 44/67, decommed 8, removed 0
+H 997 - pulse quorum (actual  for H 997): [1399, 1759, 410, 660, 10, 505, 1751, 507, 812, 300, 350, 49]
+H 1000 - pulse quorum (predict for H 1001) is already controlled by attackers
+H 1004 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 44/68
+H 1005 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 44/69
+H 1010 - pulse quorum (predict for H 1011) is already controlled by attackers
+H 1014 - pulse quorum (predict for H 1015) is already controlled by attackers
+H 1030 - pulse quorum (predict for H 1031) is already controlled by attackers
+H 1032 - pulse quorum (predict for H 1033) is already controlled by attackers
+H 1033 - pulse quorum (predict for H 1034): [446, 160, 150, 188, 237, 1607, 143, 7, 1830, 424, 329, 1057]  Success/Total: 45/70, decommed 13, removed 0
+H 1034 - pulse quorum (actual  for H 1034): [446, 160, 150, 188, 237, 1607, 143, 7, 1830, 424, 329, 1057]
+H 1038 - pulse quorum (predict for H 1039): [495, 1610, 285, 1256, 515, 271, 716, 472, 371, 97, 170, 1820]  Success/Total: 46/71, decommed 15, removed 0
+H 1039 - pulse quorum (actual  for H 1039): [495, 1610, 285, 1256, 515, 271, 716, 472, 371, 97, 170, 1820]
+H 1041 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 46/72
+H 1045 - pulse quorum (predict for H 1046) is already controlled by attackers
+H 1053 - pulse quorum (predict for H 1054): [1813, 893, 455, 453, 184, 9, 141, 1583, 1628, 1677, 203, 385]  Success/Total: 47/73, decommed 1, removed 0
+H 1054 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 47/74
+H 1054 - pulse quorum (actual  for H 1054): [1813, 893, 455, 453, 184, 9, 141, 1583, 1628, 1677, 203, 385]
+H 1060 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 47/75
+H 1063 - pulse quorum (predict for H 1064) is already controlled by attackers
+H 1066 - pulse quorum (predict for H 1067): [504, 209, 235, 241, 356, 511, 746, 1846, 219, 185, 311, 1259]  Success/Total: 48/76, decommed 4, removed 0
+H 1067 - pulse quorum (actual  for H 1067): [504, 209, 235, 241, 356, 511, 746, 1846, 219, 185, 311, 1259]
+H 1077 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 48/77
+H 1080 - pulse quorum (predict for H 1081) is already controlled by attackers
+H 1081 - pulse quorum (predict for H 1082): [1494, 308, 323, 345, 706, 849, 448, 1398, 375, 1931, 56, 293]  Success/Total: 49/78, decommed 11, removed 0
+H 1082 - pulse quorum (actual  for H 1082): [1494, 308, 323, 345, 706, 849, 448, 1398, 375, 1931, 56, 293]
+H 1088 - pulse quorum (predict for H 1089): [198, 32, 1165, 12, 377, 188, 1533, 722, 31, 107, 189, 1223]  Success/Total: 50/79, decommed 10, removed 0
+H 1089 - pulse quorum (actual  for H 1089): [198, 32, 1165, 12, 377, 188, 1533, 722, 31, 107, 189, 1223]
+H 1094 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 50/80
+H 1095 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 50/81
+H 1096 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 50/82
+H 1097 - pulse quorum (predict for H 1098): [1913, 352, 495, 679, 536, 181, 28, 1496, 351, 109, 201, 1413]  Success/Total: 51/83, decommed 13, removed 0
+H 1098 - pulse quorum (predict for H 1099): [1606, 1655, 856, 415, 1407, 341, 0, 265, 1959, 443, 344, 390]  Success/Total: 52/84, decommed 2, removed 0
+H 1099 - pulse quorum (predict for H 1100): [1417, 54, 490, 1152, 302, 155, 174, 700, 36, 1665, 1729, 288]  Success/Total: 53/85, decommed 13, removed 0
+H 1100 - pulse quorum (actual  for H 1100): [1417, 54, 490, 1152, 302, 155, 174, 700, 36, 1665, 1729, 288]
+H 1102 - pulse quorum (predict for H 1103): [1253, 981, 267, 37, 1048, 353, 252, 283, 339, 1969, 58, 1884]  Success/Total: 54/86, decommed 7, removed 0
+H 1103 - pulse quorum (actual  for H 1103): [1253, 981, 267, 37, 1048, 353, 252, 283, 339, 1969, 58, 1884]
+H 1112 - pulse quorum (predict for H 1113): [1025, 623, 432, 475, 74, 1232, 1080, 210, 1369, 483, 125, 470]  Success/Total: 55/87, decommed 8, removed 0
+H 1113 - pulse quorum (actual  for H 1113): [1025, 623, 432, 475, 74, 1232, 1080, 210, 1369, 483, 125, 470]
+H 1116 - pulse quorum (predict for H 1117) is already controlled by attackers
+H 1117 - pulse quorum (predict for H 1118) is already controlled by attackers
+H 1128 - pulse quorum (predict for H 1129): [1294, 70, 50, 156, 1764, 212, 320, 514, 1795, 51, 116, 1563]  Success/Total: 56/88, decommed 21, removed 0
+H 1129 - pulse quorum (actual  for H 1129): [1294, 70, 50, 156, 1764, 212, 320, 514, 1795, 51, 116, 1563]
+H 1132 - pulse quorum (predict for H 1133) is already controlled by attackers
+H 1134 - pulse quorum (predict for H 1135): [567, 141, 1786, 1882, 224, 1728, 402, 103, 1875, 102, 509, 486]  Success/Total: 57/89, decommed 8, removed 0
+H 1135 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 57/90
+H 1135 - pulse quorum (actual  for H 1135): [567, 141, 1786, 1882, 224, 1728, 402, 103, 1875, 102, 509, 486]
+H 1138 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 57/91
+H 1140 - pulse quorum (predict for H 1141): [1081, 1251, 198, 62, 358, 182, 647, 2, 88, 67, 852, 322]     Success/Total: 58/92, decommed 13, removed 0
+H 1141 - pulse quorum (actual  for H 1141): [1081, 1251, 198, 62, 358, 182, 647, 2, 88, 67, 852, 322]   
+H 1142 - pulse quorum (predict for H 1143) is already controlled by attackers
+H 1147 - pulse quorum (predict for H 1148): [748, 999, 287, 55, 747, 293, 505, 1676, 203, 910, 225, 348]  Success/Total: 59/93, decommed 10, removed 0
+H 1148 - pulse quorum (actual  for H 1148): [748, 999, 287, 55, 747, 293, 505, 1676, 203, 910, 225, 348]
+H 1155 - pulse quorum (predict for H 1156) is already controlled by attackers
+H 1165 - pulse quorum (predict for H 1166) is already controlled by attackers
+H 1168 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 59/94
+H 1176 - pulse quorum (predict for H 1177): [166, 488, 1563, 1732, 1472, 127, 303, 285, 474, 375, 989, 106]  Success/Total: 60/95, decommed 7, removed 0
+H 1177 - pulse quorum (actual  for H 1177): [166, 488, 1563, 1732, 1472, 127, 303, 285, 474, 375, 989, 106]
+H 1182 - pulse quorum (predict for H 1183): [205, 850, 403, 112, 1435, 1285, 343, 301, 217, 1622, 286, 113]  Success/Total: 61/96, decommed 8, removed 0
+H 1183 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 61/97
+H 1183 - pulse quorum (actual  for H 1183): [205, 850, 403, 112, 1435, 1285, 343, 301, 217, 1622, 286, 113]
+H 1185 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 61/98
+H 1186 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 61/99
+H 1190 - pulse quorum (predict for H 1191) is already controlled by attackers
+H 1199 - pulse quorum (predict for H 1200) is already controlled by attackers
+H 1200 - pulse quorum (predict for H 1201): [350, 114, 297, 390, 129, 394, 40, 1682, 1676, 192, 78, 35]   Success/Total: 62/100, decommed 7, removed 0
+H 1201 - pulse quorum (predict for H 1202) is already controlled by attackers
+H 1201 - pulse quorum (actual  for H 1201): [350, 114, 297, 390, 129, 394, 40, 1682, 1676, 192, 78, 35] 
+H 1202 - pulse quorum (predict for H 1203): [1356, 490, 91, 766, 1248, 2, 839, 371, 493, 1817, 344, 50]   Success/Total: 63/101, decommed 12, removed 0
+H 1203 - pulse quorum (actual  for H 1203): [1356, 490, 91, 766, 1248, 2, 839, 371, 493, 1817, 344, 50] 
+H 1204 - pulse quorum (predict for H 1205): [354, 1875, 178, 349, 673, 1016, 1833, 214, 302, 148, 357, 215]  Success/Total: 64/102, decommed 8, removed 0
+H 1205 - pulse quorum (predict for H 1206): [526, 517, 134, 59, 226, 461, 1118, 1792, 299, 280, 1218, 201]  Success/Total: 65/103, decommed 12, removed 0
+H 1206 - pulse quorum (actual  for H 1206): [526, 517, 134, 59, 226, 461, 1118, 1792, 299, 280, 1218, 201]
+H 1210 - pulse quorum (predict for H 1211) is already controlled by attackers
+H 1212 - pulse quorum (predict for H 1213): [515, 1785, 458, 1605, 261, 353, 393, 997, 9, 124, 1028, 436]  Success/Total: 66/104, decommed 5, removed 0
+H 1213 - pulse quorum (predict for H 1214) is already controlled by attackers
+H 1213 - pulse quorum (actual  for H 1213): [515, 1785, 458, 1605, 261, 353, 393, 997, 9, 124, 1028, 436]
+H 1214 - pulse quorum (predict for H 1215): [831, 306, 72, 429, 307, 1102, 1254, 1884, 145, 1648, 320, 294]  Success/Total: 67/105, decommed 9, removed 0
+H 1215 - pulse quorum (predict for H 1216) is already controlled by attackers
+H 1215 - pulse quorum (actual  for H 1215): [831, 306, 72, 429, 307, 1102, 1254, 1884, 145, 1648, 320, 294]
+H 1216 - pulse quorum (predict for H 1217): [335, 1579, 1251, 275, 445, 58, 1931, 151, 19, 33, 767, 230]  Success/Total: 68/106, decommed 5, removed 0
+H 1217 - pulse quorum (predict for H 1218) is already controlled by attackers
+H 1217 - pulse quorum (actual  for H 1217): [335, 1579, 1251, 275, 445, 58, 1931, 151, 19, 33, 767, 230]
+H 1218 - pulse quorum (predict for H 1219): [455, 175, 323, 1837, 989, 706, 276, 1769, 166, 457, 476, 270]  Success/Total: 69/107, decommed 13, removed 0
+H 1219 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 69/108
+H 1219 - pulse quorum (actual  for H 1219): [455, 175, 323, 1837, 989, 706, 276, 1769, 166, 457, 476, 270]
+H 1227 - pulse quorum (predict for H 1228): [1629, 77, 204, 122, 292, 156, 1047, 438, 1728, 712, 346, 238]  Success/Total: 70/109, decommed 10, removed 0
+H 1228 - pulse quorum (actual  for H 1228): [1629, 77, 204, 122, 292, 156, 1047, 438, 1728, 712, 346, 238]
+H 1230 - pulse quorum (predict for H 1231): [157, 60, 103, 127, 787, 931, 1003, 172, 704, 55, 98, 14]     Success/Total: 71/110, decommed 11, removed 0
+H 1231 - pulse quorum (predict for H 1232): [425, 1182, 1017, 406, 358, 327, 1376, 595, 464, 27, 441, 247]  Success/Total: 72/111, decommed 3, removed 0
+H 1232 - pulse quorum (actual  for H 1232): [425, 1182, 1017, 406, 358, 327, 1376, 595, 464, 27, 441, 247]
+H 1234 - pulse quorum (predict for H 1235): [1259, 439, 117, 1493, 1805, 190, 83, 1239, 290, 22, 341, 699]  Success/Total: 73/112, decommed 9, removed 0
+H 1235 - pulse quorum (actual  for H 1235): [1259, 439, 117, 1493, 1805, 190, 83, 1239, 290, 22, 341, 699]
+H 1236 - pulse quorum (predict for H 1237): [757, 1039, 164, 381, 85, 7, 431, 199, 1606, 1223, 922, 332]  Success/Total: 74/113, decommed 6, removed 0
+H 1237 - pulse quorum (actual  for H 1237): [757, 1039, 164, 381, 85, 7, 431, 199, 1606, 1223, 922, 332]
+H 1238 - pulse quorum (predict for H 1239): [511, 376, 949, 1536, 1743, 313, 288, 1328, 324, 131, 298, 196]  Success/Total: 75/114, decommed 6, removed 0
+H 1239 - pulse quorum (actual  for H 1239): [511, 376, 949, 1536, 1743, 313, 288, 1328, 324, 131, 298, 196]
+H 1241 - pulse quorum (predict for H 1242): [219, 352, 24, 798, 391, 648, 1222, 329, 5, 343, 1144, 243]   Success/Total: 76/115, decommed 6, removed 0
+H 1242 - pulse quorum (predict for H 1243): [209, 147, 508, 301, 1057, 17, 362, 39, 1193, 613, 1783, 309]  Success/Total: 77/116, decommed 3, removed 0
+H 1243 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 77/117
+H 1243 - pulse quorum (actual  for H 1243): [209, 147, 508, 301, 1057, 17, 362, 39, 1193, 613, 1783, 309]
+H 1244 - pulse quorum (predict for H 1245) is already controlled by attackers
+H 1249 - pulse quorum (predict for H 1250) is already controlled by attackers
+H 1257 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 77/118
+H 1264 - pulse quorum (predict for H 1265) is already controlled by attackers
+H 1265 - pulse quorum (predict for H 1266): [1742, 434, 173, 65, 1776, 1268, 140, 608, 484, 267, 725, 410]  Success/Total: 78/119, decommed 6, removed 0
+H 1266 - pulse quorum (predict for H 1267): [1313, 54, 971, 1839, 1230, 487, 143, 457, 294, 6, 212, 426]  Success/Total: 79/120, decommed 6, removed 0
+H 1267 - pulse quorum (predict for H 1268) is already controlled by attackers
+H 1267 - pulse quorum (actual  for H 1267): [1313, 54, 971, 1839, 1230, 487, 143, 457, 294, 6, 212, 426]
+H 1268 - pulse quorum (predict for H 1269): [133, 137, 1748, 259, 404, 485, 1282, 202, 116, 632, 496, 882]  Success/Total: 80/121, decommed 2, removed 0
+H 1269 - pulse quorum (predict for H 1270): [1581, 1424, 993, 168, 577, 455, 398, 2, 822, 279, 418, 317]  Success/Total: 81/122, decommed 4, removed 0
+H 1270 - pulse quorum (actual  for H 1270): [1581, 1424, 993, 168, 577, 455, 398, 2, 822, 279, 418, 317]
+H 1277 - pulse quorum (predict for H 1278) is already controlled by attackers
+H 1278 - pulse quorum (predict for H 1279): [1663, 190, 465, 1481, 144, 71, 482, 440, 45, 519, 502, 1542]  Success/Total: 82/123, decommed 8, removed 0
+H 1279 - pulse quorum (predict for H 1280) is already controlled by attackers
+H 1279 - pulse quorum (actual  for H 1279): [1663, 190, 465, 1481, 144, 71, 482, 440, 45, 519, 502, 1542]
+H 1280 - pulse quorum (predict for H 1281): [1913, 77, 337, 384, 1207, 318, 1077, 950, 1492, 253, 228, 183]  Success/Total: 83/124, decommed 9, removed 0
+H 1281 - pulse quorum (predict for H 1282): [495, 420, 339, 1937, 395, 957, 1417, 1287, 246, 157, 142, 203]  Success/Total: 84/125, decommed 12, removed 0
+H 1282 - pulse quorum (predict for H 1283) is already controlled by attackers
+H 1282 - pulse quorum (actual  for H 1282): [495, 420, 339, 1937, 395, 957, 1417, 1287, 246, 157, 142, 203]
+H 1284 - pulse quorum (predict for H 1285): [1959, 486, 1846, 364, 1902, 879, 629, 119, 27, 186, 5, 84]   Success/Total: 85/126, decommed 11, removed 0
+H 1285 - pulse quorum (actual  for H 1285): [1959, 486, 1846, 364, 1902, 879, 629, 119, 27, 186, 5, 84] 
+H 1290 - pulse quorum (predict for H 1291): [721, 244, 332, 631, 118, 32, 91, 520, 156, 1856, 53, 380]    Success/Total: 86/127, decommed 5, removed 0
+H 1291 - pulse quorum (predict for H 1292): [370, 450, 191, 518, 24, 215, 679, 338, 1988, 120, 1435, 122]  Success/Total: 87/128, decommed 5, removed 0
+H 1292 - pulse quorum (predict for H 1293) is already controlled by attackers
+H 1292 - pulse quorum (actual  for H 1292): [370, 450, 191, 518, 24, 215, 679, 338, 1988, 120, 1435, 122]
+H 1293 - pulse quorum (predict for H 1294) is already controlled by attackers
+H 1294 - pulse quorum (predict for H 1295) is already controlled by attackers
+H 1295 - pulse quorum (predict for H 1296): [432, 64, 1273, 501, 40, 419, 567, 327, 1270, 508, 30, 28]    Success/Total: 88/129, decommed 6, removed 0
+H 1296 - pulse quorum (actual  for H 1296): [432, 64, 1273, 501, 40, 419, 567, 327, 1270, 508, 30, 28]  
+H 1299 - pulse quorum (predict for H 1300): [494, 1764, 459, 162, 194, 240, 187, 839, 1916, 235, 214, 511]  Success/Total: 89/130, decommed 8, removed 0
+H 1300 - pulse quorum (predict for H 1301) is already controlled by attackers
+H 1300 - pulse quorum (actual  for H 1300): [494, 1764, 459, 162, 194, 240, 187, 839, 1916, 235, 214, 511]
+H 1301 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 89/131
+H 1302 - pulse quorum (predict for H 1303) is already controlled by attackers
+H 1303 - pulse quorum (predict for H 1304) is already controlled by attackers
+H 1304 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 89/132
+H 1305 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 89/133
+H 1306 - pulse quorum (predict for H 1307) is already controlled by attackers
+H 1307 - pulse quorum (predict for H 1308) is already controlled by attackers
+H 1308 - pulse quorum (predict for H 1309) is already controlled by attackers
+H 1312 - pulse quorum (predict for H 1313): [1566, 38, 110, 1090, 35, 1746, 1781, 444, 60, 67, 703, 480]  Success/Total: 90/134, decommed 5, removed 0
+H 1313 - pulse quorum (predict for H 1314): [96, 408, 56, 390, 178, 383, 421, 413, 1698, 1488, 881, 434]  Success/Total: 91/135, decommed 1, removed 0
+H 1314 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 91/136
+H 1314 - pulse quorum (actual  for H 1314): [96, 408, 56, 390, 178, 383, 421, 413, 1698, 1488, 881, 434]
+H 1315 - pulse quorum (predict for H 1316) is already controlled by attackers
+H 1316 - pulse quorum (predict for H 1317): [1790, 314, 1020, 746, 1805, 358, 489, 1543, 11, 286, 281, 169]  Success/Total: 92/137, decommed 2, removed 0
+H 1317 - pulse quorum (predict for H 1318) is already controlled by attackers
+H 1317 - pulse quorum (actual  for H 1317): [1790, 314, 1020, 746, 1805, 358, 489, 1543, 11, 286, 281, 169]
+H 1318 - pulse quorum (predict for H 1319) is already controlled by attackers
+H 1319 - pulse quorum (predict for H 1320) is already controlled by attackers
+H 1320 - pulse quorum (predict for H 1321) is already controlled by attackers
+H 1321 - pulse quorum (predict for H 1322) is already controlled by attackers
+H 1322 - pulse quorum (predict for H 1323): [500, 473, 510, 200, 123, 1329, 36, 46, 449, 290, 1783, 348]  Success/Total: 93/138, decommed 7, removed 0
+H 1323 - pulse quorum (predict for H 1324): [442, 1264, 84, 583, 271, 267, 410, 354, 1029, 218, 71, 68]   Success/Total: 94/139, decommed 5, removed 0
+H 1324 - pulse quorum (actual  for H 1324): [442, 1264, 84, 583, 271, 267, 410, 354, 1029, 218, 71, 68] 
+H 1325 - pulse quorum (predict for H 1326): [1832, 94, 663, 6, 143, 712, 431, 1140, 1417, 490, 505, 119]  Success/Total: 95/140, decommed 6, removed 0
+H 1326 - pulse quorum (actual  for H 1326): [1832, 94, 663, 6, 143, 712, 431, 1140, 1417, 490, 505, 119]
+H 1327 - pulse quorum (predict for H 1328) is already controlled by attackers
+H 1328 - pulse quorum (predict for H 1329) is already controlled by attackers
+H 1329 - pulse quorum (predict for H 1330) is already controlled by attackers
+H 1330 - pulse quorum (predict for H 1331): [415, 1704, 1896, 255, 742, 395, 506, 138, 1801, 465, 111, 122]  Success/Total: 96/141, decommed 6, removed 0
+H 1331 - pulse quorum (predict for H 1332) is already controlled by attackers
+H 1331 - pulse quorum (actual  for H 1331): [415, 1704, 1896, 255, 742, 395, 506, 138, 1801, 465, 111, 122]
+H 1332 - pulse quorum (predict for H 1333) is already controlled by attackers
+H 1333 - pulse quorum (predict for H 1334) is already controlled by attackers
+H 1334 - pulse quorum (predict for H 1335) is already controlled by attackers
+H 1336 - pulse quorum (predict for H 1337) is already controlled by attackers
+H 1338 - pulse quorum (predict for H 1339): [673, 1353, 1835, 1669, 384, 192, 747, 48, 380, 318, 301, 342]  Success/Total: 97/142, decommed 7, removed 0
+H 1339 - pulse quorum (actual  for H 1339): [673, 1353, 1835, 1669, 384, 192, 747, 48, 380, 318, 301, 342]
+H 1340 - pulse quorum (predict for H 1341) is already controlled by attackers
+H 1341 - pulse quorum (predict for H 1342): [1857, 25, 173, 1327, 31, 176, 186, 1755, 361, 1856, 349, 1894]  Success/Total: 98/143, decommed 7, removed 0
+H 1342 - pulse quorum (predict for H 1343) is already controlled by attackers
+H 1342 - pulse quorum (actual  for H 1342): [1857, 25, 173, 1327, 31, 176, 186, 1755, 361, 1856, 349, 1894]
+H 1343 - pulse quorum (predict for H 1344) is already controlled by attackers
+H 1344 - pulse quorum (predict for H 1345): [34, 3, 278, 265, 15, 1654, 840, 497, 108, 386, 86, 1033]     Success/Total: 99/144, decommed 5, removed 0
+H 1345 - pulse quorum (predict for H 1346) is already controlled by attackers
+H 1345 - pulse quorum (actual  for H 1345): [34, 3, 278, 265, 15, 1654, 840, 497, 108, 386, 86, 1033]   
+H 1346 - pulse quorum (predict for H 1347) is already controlled by attackers
+H 1347 - pulse quorum (predict for H 1348): [393, 160, 889, 305, 153, 503, 37, 1442, 1622, 782, 446, 447]  Success/Total: 100/145, decommed 2, removed 0
+H 1348 - pulse quorum (actual  for H 1348): [393, 160, 889, 305, 153, 503, 37, 1442, 1622, 782, 446, 447]
+H 1349 - pulse quorum (predict for H 1350) is already controlled by attackers
+H 1350 - pulse quorum (predict for H 1351) is already controlled by attackers
+H 1351 - pulse quorum (predict for H 1352) is already controlled by attackers
+H 1354 - pulse quorum (predict for H 1355) is already controlled by attackers
+H 1356 - pulse quorum (predict for H 1357) is already controlled by attackers
+H 1358 - pulse quorum (predict for H 1359) is already controlled by attackers
+H 1359 - pulse quorum (predict for H 1360) is already controlled by attackers
+H 1362 - pulse quorum (predict for H 1363) is already controlled by attackers
+H 1363 - pulse quorum (predict for H 1364) is already controlled by attackers
+H 1366 - pulse quorum (predict for H 1367) is already controlled by attackers
+H 1367 - pulse quorum (predict for H 1368) is already controlled by attackers
+H 1368 - pulse quorum (predict for H 1369) is already controlled by attackers
+H 1369 - pulse quorum (predict for H 1370) is already controlled by attackers
+H 1370 - pulse quorum (predict for H 1371) is already controlled by attackers
+H 1371 - pulse quorum (predict for H 1372) is already controlled by attackers
+H 1372 - pulse quorum (predict for H 1373): [368, 1077, 36, 149, 0, 314, 1748, 482, 1016, 54, 932, 177]   Success/Total: 101/146, decommed 2, removed 0
+H 1373 - pulse quorum (predict for H 1374) is already controlled by attackers
+H 1373 - pulse quorum (actual  for H 1373): [368, 1077, 36, 149, 0, 314, 1748, 482, 1016, 54, 932, 177] 
+H 1374 - pulse quorum (predict for H 1375) is already controlled by attackers
+H 1377 - pulse quorum (predict for H 1378) is already controlled by attackers
+H 1378 - pulse quorum (predict for H 1379): [445, 27, 73, 279, 357, 355, 92, 120, 356, 1412, 414, 797]    Success/Total: 102/147, decommed 5, removed 0
+H 1379 - pulse quorum (predict for H 1380): [230, 17, 2, 807, 192, 351, 506, 1706, 508, 237, 1193, 472]   Success/Total: 103/148, decommed 1, removed 0
+H 1380 - pulse quorum (predict for H 1381): [61, 407, 1746, 203, 207, 179, 682, 1574, 260, 594, 100, 491]  Success/Total: 104/149, decommed 2, removed 0
+H 1381 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 104/150
+H 1381 - pulse quorum (actual  for H 1381): [61, 407, 1746, 203, 207, 179, 682, 1574, 260, 594, 100, 491]
+H 1382 - pulse quorum (predict for H 1383) is already controlled by attackers
+H 1383 - pulse quorum (predict for H 1384): [725, 1537, 298, 243, 903, 1417, 67, 1899, 277, 157, 48, 359]  Success/Total: 105/151, decommed 7, removed 0
+H 1384 - pulse quorum (predict for H 1385): [140, 389, 591, 839, 7, 434, 304, 1256, 50, 417, 88, 954]     Success/Total: 106/152, decommed 1, removed 0
+H 1385 - pulse quorum (actual  for H 1385): [140, 389, 591, 839, 7, 434, 304, 1256, 50, 417, 88, 954]   
+H 1386 - pulse quorum (predict for H 1387) is already controlled by attackers
+H 1387 - pulse quorum (predict for H 1388) is already controlled by attackers
+H 1388 - pulse quorum (predict for H 1389) is already controlled by attackers
+H 1389 - pulse quorum (predict for H 1390): [1898, 478, 91, 424, 1907, 1046, 1805, 1908, 281, 343, 264, 347]  Success/Total: 107/153, decommed 6, removed 0
+H 1390 - pulse quorum (actual  for H 1390): [1898, 478, 91, 424, 1907, 1046, 1805, 1908, 281, 343, 264, 347]
+H 1391 - pulse quorum (predict for H 1392) is already controlled by attackers
+H 1392 - pulse quorum (predict for H 1393) is already controlled by attackers
+H 1393 - pulse quorum (predict for H 1394) is already controlled by attackers
+H 1394 - pulse quorum (predict for H 1395) is already controlled by attackers
+H 1395 - pulse quorum (predict for H 1396) is already controlled by attackers
+H 1396 - pulse quorum (predict for H 1397) is already controlled by attackers
+H 1397 - pulse quorum (predict for H 1398) is already controlled by attackers
+H 1400 - pulse quorum (predict for H 1401): [104, 452, 1587, 336, 681, 393, 1488, 285, 372, 366, 176, 1450]  Success/Total: 108/154, decommed 6, removed 0
+H 1401 - pulse quorum (predict for H 1402): [1937, 957, 364, 42, 1389, 408, 395, 442, 1442, 474, 196, 690]  Success/Total: 109/155, decommed 4, removed 0
+H 1402 - pulse quorum (predict for H 1403) is already controlled by attackers
+H 1402 - pulse quorum (actual  for H 1402): [1937, 957, 364, 42, 1389, 408, 395, 442, 1442, 474, 196, 690]
+H 1404 - pulse quorum (predict for H 1405) is already controlled by attackers
+H 1405 - pulse quorum (predict for H 1406) is already controlled by attackers
+H 1406 - pulse quorum (predict for H 1407) is already controlled by attackers
+H 1408 - pulse quorum (predict for H 1409) is already controlled by attackers
+H 1409 - pulse quorum (predict for H 1410) is already controlled by attackers
+H 1410 - pulse quorum (predict for H 1411) is already controlled by attackers
+H 1411 - pulse quorum (predict for H 1412) is already controlled by attackers
+H 1412 - pulse quorum (predict for H 1413): [215, 323, 54, 412, 112, 1264, 383, 24, 1492, 1636, 446, 333]  Success/Total: 110/156, decommed 3, removed 0
+H 1413 - pulse quorum (predict for H 1414) is already controlled by attackers
+H 1413 - pulse quorum (actual  for H 1413): [215, 323, 54, 412, 112, 1264, 383, 24, 1492, 1636, 446, 333]
+H 1414 - pulse quorum (predict for H 1415) is already controlled by attackers
+H 1415 - pulse quorum (predict for H 1416) is already controlled by attackers
+H 1416 - pulse quorum (predict for H 1417) is already controlled by attackers
+H 1417 - pulse quorum (predict for H 1418) is already controlled by attackers
+H 1418 - pulse quorum (predict for H 1419) is already controlled by attackers
+H 1419 - pulse quorum (predict for H 1420) is already controlled by attackers
+H 1420 - pulse quorum (predict for H 1421) is already controlled by attackers
+H 1421 - pulse quorum (predict for H 1422) is already controlled by attackers
+H 1422 - pulse quorum (predict for H 1423) is already controlled by attackers
+H 1423 - pulse quorum (predict for H 1424) is already controlled by attackers
+H 1424 - pulse quorum (predict for H 1425) is already controlled by attackers
+H 1425 - pulse quorum (predict for H 1426) is already controlled by attackers
+H 1426 - pulse quorum (predict for H 1427) is already controlled by attackers
+H 1427 - pulse quorum (predict for H 1428) is already controlled by attackers
+H 1428 - pulse quorum (predict for H 1429) is already controlled by attackers
+H 1429 - pulse quorum (predict for H 1430) is already controlled by attackers
+H 1430 - pulse quorum (predict for H 1431) is already controlled by attackers
+H 1431 - pulse quorum (predict for H 1432) is already controlled by attackers
+H 1432 - pulse quorum (predict for H 1433) is already controlled by attackers
+H 1433 - pulse quorum (predict for H 1434): [418, 1637, 168, 325, 80, 1322, 304, 199, 31, 47, 631, 63]    Success/Total: 111/157, decommed 2, removed 0
+H 1434 - pulse quorum (predict for H 1435): [72, 9, 349, 1145, 373, 1996, 440, 216, 374, 1302, 410, 1374]  Success/Total: 112/158, decommed 2, removed 0
+H 1435 - pulse quorum (predict for H 1436) is already controlled by attackers
+H 1435 - pulse quorum (actual  for H 1435): [72, 9, 349, 1145, 373, 1996, 440, 216, 374, 1302, 410, 1374]
+H 1436 - pulse quorum (predict for H 1437) is already controlled by attackers
+H 1437 - pulse quorum (predict for H 1438) is already controlled by attackers
+H 1438 - pulse quorum (predict for H 1439) is already controlled by attackers
+H 1440 - pulse quorum (predict for H 1441) is already controlled by attackers
+H 1442 - pulse quorum (predict for H 1443) is already controlled by attackers
+H 1443 - pulse quorum (predict for H 1444) is already controlled by attackers
+H 1444 - pulse quorum (predict for H 1445) is already controlled by attackers
+H 1445 - pulse quorum (predict for H 1446) is already controlled by attackers
+H 1446 - pulse quorum (predict for H 1447): [255, 405, 997, 1442, 1835, 67, 483, 193, 276, 48, 83, 404]   Success/Total: 113/159, decommed 3, removed 0
+H 1447 - pulse quorum (predict for H 1448) is already controlled by attackers
+H 1447 - pulse quorum (actual  for H 1447): [255, 405, 997, 1442, 1835, 67, 483, 193, 276, 48, 83, 404] 
+H 1448 - pulse quorum (predict for H 1449) is already controlled by attackers
+H 1449 - pulse quorum (predict for H 1450) is already controlled by attackers
+H 1450 - pulse quorum (predict for H 1451) is already controlled by attackers
+H 1451 - pulse quorum (predict for H 1452) is already controlled by attackers
+H 1452 - pulse quorum (predict for H 1453) is already controlled by attackers
+H 1453 - pulse quorum (predict for H 1454) is already controlled by attackers
+H 1454 - pulse quorum (predict for H 1455) is already controlled by attackers
+H 1455 - pulse quorum (predict for H 1456) is already controlled by attackers
+H 1456 - pulse quorum (predict for H 1457) is already controlled by attackers
+H 1457 - pulse quorum (predict for H 1458) is already controlled by attackers
+H 1458 - pulse quorum (predict for H 1459) is already controlled by attackers
+H 1460 - pulse quorum (predict for H 1461) is already controlled by attackers
+H 1461 - pulse quorum (predict for H 1462) is already controlled by attackers
+H 1462 - pulse quorum (predict for H 1463) is already controlled by attackers
+H 1463 - pulse quorum (predict for H 1464) is already controlled by attackers
+H 1464 - pulse quorum (predict for H 1465) is already controlled by attackers
+H 1465 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 113/160
+H 1466 - pulse quorum (predict for H 1467) is already controlled by attackers
+H 1467 - pulse quorum (predict for H 1468) is already controlled by attackers
+H 1468 - pulse quorum (predict for H 1469) is already controlled by attackers
+H 1469 - pulse quorum (predict for H 1470) is already controlled by attackers
+H 1470 - pulse quorum (predict for H 1471) is already controlled by attackers
+H 1471 - pulse quorum (predict for H 1472) is already controlled by attackers
+H 1472 - pulse quorum (predict for H 1473) is already controlled by attackers
+H 1473 - pulse quorum (predict for H 1474) is already controlled by attackers
+H 1474 - pulse quorum (predict for H 1475) is already controlled by attackers
+H 1475 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 113/161
+H 1476 - pulse quorum (predict for H 1477) is already controlled by attackers
+H 1477 - pulse quorum (predict for H 1478): [1790, 1302, 436, 416, 216, 954, 168, 512, 68, 1683, 879, 439]  Success/Total: 114/162, decommed 4, removed 0
+H 1478 - pulse quorum (predict for H 1479) is already controlled by attackers
+H 1478 - pulse quorum (actual  for H 1478): [1790, 1302, 436, 416, 216, 954, 168, 512, 68, 1683, 879, 439]
+H 1479 - pulse quorum (predict for H 1480) is already controlled by attackers
+H 1480 - pulse quorum (predict for H 1481) is already controlled by attackers
+H 1481 - pulse quorum (predict for H 1482) is already controlled by attackers
+H 1482 - pulse quorum (predict for H 1483): [189, 379, 45, 85, 1441, 950, 392, 394, 500, 882, 1669, 323]  Success/Total: 115/163, decommed 5, removed 0
+H 1483 - pulse quorum (predict for H 1484) is already controlled by attackers
+H 1483 - pulse quorum (actual  for H 1483): [189, 379, 45, 85, 1441, 950, 392, 394, 500, 882, 1669, 323]
+H 1484 - pulse quorum (predict for H 1485) is already controlled by attackers
+H 1485 - pulse quorum (predict for H 1486) is already controlled by attackers
+H 1486 - pulse quorum (predict for H 1487) is already controlled by attackers
+H 1487 - pulse quorum (predict for H 1488) is already controlled by attackers
+H 1488 - pulse quorum (predict for H 1489) is already controlled by attackers
+H 1489 - pulse quorum (predict for H 1490) is already controlled by attackers
+H 1490 - pulse quorum (predict for H 1491) is already controlled by attackers
+H 1491 - pulse quorum (predict for H 1492) is already controlled by attackers
+H 1492 - pulse quorum (predict for H 1493) is already controlled by attackers
+H 1493 - pulse quorum (predict for H 1494) is already controlled by attackers
+H 1494 - pulse quorum (predict for H 1495) is already controlled by attackers
+H 1495 - pulse quorum (predict for H 1496) is already controlled by attackers
+H 1496 - pulse quorum (predict for H 1497) is already controlled by attackers
+H 1497 - pulse quorum (predict for H 1498) is already controlled by attackers
+H 1498 - pulse quorum (predict for H 1499) is already controlled by attackers
+H 1499 - pulse quorum (predict for H 1500) is already controlled by attackers
+H 1500 - pulse quorum (predict for H 1501) is already controlled by attackers
+H 1501 - pulse quorum (predict for H 1502) is already controlled by attackers
+H 1502 - pulse quorum (predict for H 1503) is already controlled by attackers
+H 1503 - pulse quorum (predict for H 1504) is already controlled by attackers
+H 1504 - pulse quorum (predict for H 1505): [185, 122, 1111, 488, 504, 401, 450, 1612, 425, 464, 1835, 511]  Success/Total: 116/164, decommed 5, removed 0
+H 1505 - pulse quorum (predict for H 1506) is already controlled by attackers
+H 1505 - pulse quorum (actual  for H 1505): [185, 122, 1111, 488, 504, 401, 450, 1612, 425, 464, 1835, 511]
+H 1506 - pulse quorum (predict for H 1507) is already controlled by attackers
+H 1507 - pulse quorum (predict for H 1508) is already controlled by attackers
+H 1508 - pulse quorum (predict for H 1509): [576, 202, 32, 232, 16, 250, 106, 35, 201, 177, 506, 1683]    Success/Total: 117/165, decommed 5, removed 0
+H 1509 - pulse quorum (predict for H 1510) is already controlled by attackers
+H 1509 - pulse quorum (actual  for H 1509): [576, 202, 32, 232, 16, 250, 106, 35, 201, 177, 506, 1683]  
+H 1510 - pulse quorum (predict for H 1511): [1937, 8, 211, 486, 331, 503, 285, 438, 1698, 1704, 1874, 882]  Success/Total: 118/166, decommed 7, removed 0
+H 1511 - pulse quorum (predict for H 1512) is already controlled by attackers
+H 1511 - pulse quorum (actual  for H 1511): [1937, 8, 211, 486, 331, 503, 285, 438, 1698, 1704, 1874, 882]
+H 1512 - pulse quorum (predict for H 1513) is already controlled by attackers
+H 1513 - pulse quorum (predict for H 1514): [118, 453, 1577, 474, 228, 363, 362, 370, 79, 1130, 1916, 206]  Success/Total: 119/167, decommed 5, removed 0
+H 1514 - pulse quorum (predict for H 1515) is already controlled by attackers
+H 1514 - pulse quorum (actual  for H 1514): [118, 453, 1577, 474, 228, 363, 362, 370, 79, 1130, 1916, 206]
+H 1515 - pulse quorum (predict for H 1516) is already controlled by attackers
+H 1516 - pulse quorum (predict for H 1517) is already controlled by attackers
+H 1517 - pulse quorum (predict for H 1518) is already controlled by attackers
+H 1518 - pulse quorum (predict for H 1519) is already controlled by attackers
+H 1519 - pulse quorum (predict for H 1520) is already controlled by attackers
+H 1520 - pulse quorum (predict for H 1521) is already controlled by attackers
+H 1521 - pulse quorum (predict for H 1522) is already controlled by attackers
+H 1522 - pulse quorum (predict for H 1523) is already controlled by attackers
+H 1523 - pulse quorum (predict for H 1524) is already controlled by attackers
+H 1524 - pulse quorum (predict for H 1525) is already controlled by attackers
+H 1525 - pulse quorum (predict for H 1526) is already controlled by attackers
+H 1526 - pulse quorum (predict for H 1527) is already controlled by attackers
+H 1527 - pulse quorum (predict for H 1528) is already controlled by attackers
+H 1528 - pulse quorum (predict for H 1529): [1407, 183, 257, 87, 375, 445, 1776, 402, 1204, 92, 1268, 322]  Success/Total: 120/168, decommed 3, removed 0
+H 1529 - pulse quorum (predict for H 1530) is already controlled by attackers
+H 1529 - pulse quorum (actual  for H 1529): [1407, 183, 257, 87, 375, 445, 1776, 402, 1204, 92, 1268, 322]
+H 1530 - pulse quorum (predict for H 1531) is already controlled by attackers
+H 1531 - pulse quorum (predict for H 1532) is already controlled by attackers
+H 1532 - pulse quorum (predict for H 1533) is already controlled by attackers
+H 1533 - pulse quorum (predict for H 1534) is already controlled by attackers
+H 1534 - pulse quorum (predict for H 1535) is already controlled by attackers
+H 1535 - pulse quorum (predict for H 1536) is already controlled by attackers
+H 1536 - pulse quorum (predict for H 1537) is already controlled by attackers
+H 1537 - pulse quorum (predict for H 1538) is already controlled by attackers
+H 1538 - pulse quorum (predict for H 1539) is already controlled by attackers
+H 1539 - pulse quorum (predict for H 1540) is already controlled by attackers
+H 1540 - pulse quorum (predict for H 1541) is already controlled by attackers
+H 1541 - pulse quorum (predict for H 1542) is already controlled by attackers
+H 1542 - pulse quorum (predict for H 1543) is already controlled by attackers
+H 1543 - pulse quorum (predict for H 1544) is already controlled by attackers
+H 1544 - pulse quorum (predict for H 1545) is already controlled by attackers
+H 1545 - pulse quorum (predict for H 1546) is already controlled by attackers
+H 1546 - pulse quorum (predict for H 1547) is already controlled by attackers
+H 1547 - pulse quorum (predict for H 1548) is already controlled by attackers
+H 1548 - pulse quorum (predict for H 1549) is already controlled by attackers
+H 1549 - pulse quorum (predict for H 1550) is already controlled by attackers
+H 1550 - pulse quorum (predict for H 1551) is already controlled by attackers
+H 1551 - pulse quorum (predict for H 1552) is already controlled by attackers
+H 1552 - pulse quorum (predict for H 1553) is already controlled by attackers
+H 1553 - pulse quorum (predict for H 1554) is already controlled by attackers
+H 1554 - pulse quorum (predict for H 1555) is already controlled by attackers
+H 1555 - pulse quorum (predict for H 1556) is already controlled by attackers
+H 1556 - pulse quorum (predict for H 1557) is already controlled by attackers
+H 1557 - pulse quorum (predict for H 1558) is already controlled by attackers
+H 1558 - pulse quorum (predict for H 1559) is already controlled by attackers
+H 1559 - pulse quorum (predict for H 1560) is already controlled by attackers
+H 1560 - pulse quorum (predict for H 1561) is already controlled by attackers
+H 1562 - pulse quorum (predict for H 1563) is already controlled by attackers
+H 1563 - pulse quorum (predict for H 1564) is already controlled by attackers
+H 1564 - pulse quorum (predict for H 1565) is already controlled by attackers
+H 1565 - pulse quorum (predict for H 1566) is already controlled by attackers
+H 1566 - pulse quorum (predict for H 1567) is already controlled by attackers
+H 1567 - pulse quorum (predict for H 1568) is already controlled by attackers
+H 1568 - pulse quorum (predict for H 1569) is already controlled by attackers
+H 1569 - pulse quorum (predict for H 1570) is already controlled by attackers
+H 1570 - pulse quorum (predict for H 1571) is already controlled by attackers
+H 1571 - pulse quorum (predict for H 1572) is already controlled by attackers
+H 1572 - pulse quorum (predict for H 1573) is already controlled by attackers
+H 1573 - pulse quorum (predict for H 1574) is already controlled by attackers
+H 1574 - pulse quorum (predict for H 1575) is already controlled by attackers
+H 1575 - pulse quorum (predict for H 1576) is already controlled by attackers
+H 1576 - pulse quorum (predict for H 1577) is already controlled by attackers
+H 1578 - pulse quorum (predict for H 1579) is already controlled by attackers
+H 1579 - pulse quorum (predict for H 1580) is already controlled by attackers
+H 1580 - pulse quorum (predict for H 1581) is already controlled by attackers
+H 1581 - pulse quorum (predict for H 1582) is already controlled by attackers
+H 1582 - pulse quorum (predict for H 1583) is already controlled by attackers
+H 1583 - pulse quorum (predict for H 1584) is already controlled by attackers
+H 1584 - pulse quorum (predict for H 1585) is already controlled by attackers
+H 1585 - pulse quorum (predict for H 1586) is already controlled by attackers
+H 1586 - pulse quorum (predict for H 1587) is already controlled by attackers
+H 1587 - pulse quorum (predict for H 1588) is already controlled by attackers
+H 1588 - pulse quorum (predict for H 1589) is already controlled by attackers
+H 1589 - pulse quorum (predict for H 1590) is already controlled by attackers
+H 1590 - pulse quorum (predict for H 1591) is already controlled by attackers
+H 1591 - pulse quorum (predict for H 1592) is already controlled by attackers
+H 1592 - pulse quorum (predict for H 1593) is already controlled by attackers
+H 1593 - pulse quorum (predict for H 1594) is already controlled by attackers
+H 1594 - pulse quorum (predict for H 1595) is already controlled by attackers
+H 1595 - pulse quorum (predict for H 1596) is already controlled by attackers
+H 1596 - pulse quorum (predict for H 1597) is already controlled by attackers
+H 1597 - pulse quorum (predict for H 1598) is already controlled by attackers
+H 1598 - pulse quorum (predict for H 1599): [207, 63, 1894, 351, 10, 1637, 1220, 199, 66, 317, 173, 1997]  Success/Total: 121/169, decommed 1, removed 0
+H 1599 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 121/170
+H 1599 - pulse quorum (actual  for H 1599): [207, 63, 1894, 351, 10, 1637, 1220, 199, 66, 317, 173, 1997]
+H 1600 - pulse quorum (predict for H 1601) is already controlled by attackers
+H 1601 - pulse quorum (predict for H 1602) is already controlled by attackers
+H 1602 - pulse quorum (predict for H 1603) is already controlled by attackers
+H 1603 - pulse quorum (predict for H 1604) is already controlled by attackers
+H 1604 - pulse quorum (predict for H 1605) is already controlled by attackers
+H 1605 - pulse quorum (predict for H 1606) is already controlled by attackers
+H 1606 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 121/171
+H 1607 - pulse quorum (predict for H 1608) is already controlled by attackers
+H 1608 - pulse quorum (predict for H 1609): [379, 195, 142, 501, 470, 1407, 224, 280, 87, 1769, 157, 407]  Success/Total: 122/172, decommed 2, removed 0
+H 1609 - pulse quorum (predict for H 1610): [378, 433, 1669, 889, 649, 365, 417, 1726, 193, 290, 40, 357]  Success/Total: 123/173, decommed 3, removed 0
+H 1610 - pulse quorum (predict for H 1611) is already controlled by attackers
+H 1610 - pulse quorum (actual  for H 1610): [378, 433, 1669, 889, 649, 365, 417, 1726, 193, 290, 40, 357]
+H 1611 - pulse quorum (predict for H 1612) is already controlled by attackers
+H 1612 - pulse quorum (predict for H 1613) is already controlled by attackers
+H 1613 - pulse quorum (predict for H 1614) is already controlled by attackers
+H 1614 - pulse quorum (predict for H 1615) is already controlled by attackers
+H 1615 - pulse quorum (predict for H 1616) is already controlled by attackers
+H 1616 - pulse quorum (predict for H 1617) is already controlled by attackers
+H 1617 - pulse quorum (predict for H 1618) is already controlled by attackers
+H 1618 - pulse quorum (predict for H 1619) is already controlled by attackers
+H 1619 - pulse quorum (predict for H 1620) is already controlled by attackers
+H 1620 - pulse quorum (predict for H 1621) is already controlled by attackers
+H 1621 - pulse quorum (predict for H 1622) is already controlled by attackers
+H 1622 - pulse quorum (predict for H 1623) is already controlled by attackers
+H 1623 - pulse quorum (predict for H 1624) is already controlled by attackers
+H 1624 - failed to find a decommission comibination, decommission all honest workers instead Success/Total: 123/174
+H 1625 - pulse quorum (predict for H 1626) is already controlled by attackers
+H 1626 - pulse quorum (predict for H 1627) is already controlled by attackers
+H 1627 - pulse quorum (predict for H 1628) is already controlled by attackers
+H 1628 - pulse quorum (predict for H 1629) is already controlled by attackers
+H 1629 - pulse quorum (predict for H 1630) is already controlled by attackers
+H 1630 - pulse quorum (predict for H 1631) is already controlled by attackers
+H 1631 - pulse quorum (predict for H 1632) is already controlled by attackers
+H 1632 - pulse quorum (predict for H 1633) is already controlled by attackers
+H 1633 - pulse quorum (predict for H 1634) is already controlled by attackers
+H 1634 - pulse quorum (predict for H 1635) is already controlled by attackers
+H 1635 - pulse quorum (predict for H 1636) is already controlled by attackers
+H 1636 - pulse quorum (predict for H 1637) is already controlled by attackers
+H 1637 - pulse quorum (predict for H 1638) is already controlled by attackers
+H 1638 - pulse quorum (predict for H 1639) is already controlled by attackers
+H 1639 - pulse quorum (predict for H 1640) is already controlled by attackers
+H 1640 - pulse quorum (predict for H 1641) is already controlled by attackers
+H 1641 - pulse quorum (predict for H 1642) is already controlled by attackers
+H 1642 - pulse quorum (predict for H 1643) is already controlled by attackers
+H 1643 - pulse quorum (predict for H 1644) is already controlled by attackers
+H 1644 - pulse quorum (predict for H 1645) is already controlled by attackers
+H 1645 - pulse quorum (predict for H 1646) is already controlled by attackers
+H 1646 - pulse quorum (predict for H 1647) is already controlled by attackers
+H 1647 - pulse quorum (predict for H 1648) is already controlled by attackers
+H 1648 - pulse quorum (predict for H 1649) is already controlled by attackers
+H 1649 - pulse quorum (predict for H 1650) is already controlled by attackers
+H 1650 - pulse quorum (predict for H 1651) is already controlled by attackers
+H 1651 - pulse quorum (predict for H 1652) is already controlled by attackers
+H 1652 - pulse quorum (predict for H 1653) is already controlled by attackers
+H 1653 - pulse quorum (predict for H 1654) is already controlled by attackers
+H 1654 - pulse quorum (predict for H 1655) is already controlled by attackers
+H 1655 - pulse quorum (predict for H 1656) is already controlled by attackers
+H 1656 - pulse quorum (predict for H 1657) is already controlled by attackers
+H 1657 - pulse quorum (predict for H 1658) is already controlled by attackers
+H 1658 - pulse quorum (predict for H 1659) is already controlled by attackers
+H 1659 - pulse quorum (predict for H 1660) is already controlled by attackers
+H 1660 - pulse quorum (predict for H 1661) is already controlled by attackers
+H 1661 - pulse quorum (predict for H 1662) is already controlled by attackers
+H 1662 - pulse quorum (predict for H 1663) is already controlled by attackers
+H 1663 - pulse quorum (predict for H 1664) is already controlled by attackers
+H 1664 - pulse quorum (predict for H 1665) is already controlled by attackers
+H 1665 - pulse quorum (predict for H 1666) is already controlled by attackers
+H 1666 - pulse quorum (predict for H 1667) is already controlled by attackers
+H 1667 - pulse quorum (predict for H 1668): [162, 371, 36, 1032, 144, 484, 316, 28, 1698, 1846, 480, 46]  Success/Total: 124/175, decommed 1, removed 0
+H 1668 - pulse quorum (predict for H 1669) is already controlled by attackers
+H 1668 - pulse quorum (actual  for H 1668): [162, 371, 36, 1032, 144, 484, 316, 28, 1698, 1846, 480, 46]
+H 1669 - pulse quorum (predict for H 1670) is already controlled by attackers
+H 1670 - pulse quorum (predict for H 1671) is already controlled by attackers
+H 1671 - pulse quorum (predict for H 1672) is already controlled by attackers
+H 1672 - pulse quorum (predict for H 1673) is already controlled by attackers
+H 1673 - pulse quorum (predict for H 1674) is already controlled by attackers
+H 1674 - pulse quorum (predict for H 1675) is already controlled by attackers
+H 1675 - pulse quorum (predict for H 1676) is already controlled by attackers
+H 1676 - pulse quorum (predict for H 1677) is already controlled by attackers
+H 1677 - pulse quorum (predict for H 1678) is already controlled by attackers
+H 1678 - pulse quorum (predict for H 1679) is already controlled by attackers
+H 1679 - pulse quorum (predict for H 1680) is already controlled by attackers
+H 1680 - pulse quorum (predict for H 1681) is already controlled by attackers
+H 1681 - pulse quorum (predict for H 1682) is already controlled by attackers
+H 1682 - pulse quorum (predict for H 1683) is already controlled by attackers
+H 1683 - pulse quorum (predict for H 1684) is already controlled by attackers
+H 1684 - pulse quorum (predict for H 1685) is already controlled by attackers
+H 1685 - pulse quorum (predict for H 1686) is already controlled by attackers
+H 1686 - pulse quorum (predict for H 1687) is already controlled by attackers
+H 1687 - pulse quorum (predict for H 1688) is already controlled by attackers
+H 1688 - pulse quorum (predict for H 1689) is already controlled by attackers
+H 1689 - pulse quorum (predict for H 1690) is already controlled by attackers
+H 1690 - pulse quorum (predict for H 1691) is already controlled by attackers
+H 1691 - pulse quorum (predict for H 1692) is already controlled by attackers
+H 1692 - pulse quorum (predict for H 1693) is already controlled by attackers
+H 1693 - pulse quorum (predict for H 1694) is already controlled by attackers
+H 1694 - pulse quorum (predict for H 1695) is already controlled by attackers
+H 1695 - pulse quorum (predict for H 1696) is already controlled by attackers
+H 1696 - pulse quorum (predict for H 1697) is already controlled by attackers
+H 1697 - pulse quorum (predict for H 1698) is already controlled by attackers
+H 1698 - pulse quorum (predict for H 1699) is already controlled by attackers
+H 1699 - pulse quorum (predict for H 1700) is already controlled by attackers
+H 1700 - pulse quorum (predict for H 1701) is already controlled by attackers

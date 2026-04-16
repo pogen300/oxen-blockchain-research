@@ -1,0 +1,102 @@
+use_fast_strategy: True
+adversary controls 21.0% of the network (420/2000)
+iteration 100 - adversary controls 21.0% of the network (420/2000)
+H 158 - recommissioned 0, decommissioned 0, removed 41
+iteration 200 - adversary controls 21.43950995405819% of the network (420/1959)
+iteration 300 - adversary controls 21.43950995405819% of the network (420/1959)
+iteration 400 - adversary controls 21.43950995405819% of the network (420/1959)
+iteration 500 - adversary controls 21.43950995405819% of the network (420/1959)
+iteration 600 - adversary controls 21.43950995405819% of the network (420/1959)
+iteration 700 - adversary controls 21.43950995405819% of the network (420/1959)
+H 711 - recommissioned 0, decommissioned 0, removed 38
+iteration 800 - adversary controls 21.863612701717855% of the network (420/1921)
+iteration 900 - adversary controls 21.863612701717855% of the network (420/1921)
+iteration 1000 - adversary controls 21.863612701717855% of the network (420/1921)
+iteration 1100 - adversary controls 21.863612701717855% of the network (420/1921)
+H 1199 - recommissioned 0, decommissioned 0, removed 42
+iteration 1200 - adversary controls 22.35231506120277% of the network (420/1879)
+H 1259 - recommissioned 0, decommissioned 0, removed 42
+iteration 1300 - adversary controls 22.850924918389552% of the network (420/1838)
+H 1305 - recommissioned 0, decommissioned 0, removed 39
+H 1386 - recommissioned 0, decommissioned 0, removed 38
+H 1387 - recommissioned 0, decommissioned 0, removed 36
+iteration 1400 - adversary controls 24.319629415170816% of the network (420/1727)
+iteration 1500 - adversary controls 24.319629415170816% of the network (420/1727)
+iteration 1600 - adversary controls 24.319629415170816% of the network (420/1727)
+iteration 1700 - adversary controls 24.319629415170816% of the network (420/1727)
+H 1742 - recommissioned 0, decommissioned 0, removed 37
+iteration 1800 - adversary controls 24.85207100591716% of the network (420/1690)
+iteration 1900 - adversary controls 24.85207100591716% of the network (420/1690)
+iteration 2000 - adversary controls 24.85207100591716% of the network (420/1690)
+H 2009 - recommissioned 0, decommissioned 0, removed 34
+H 2081 - recommissioned 0, decommissioned 0, removed 36
+iteration 2100 - adversary controls 25.925925925925924% of the network (420/1620)
+H 2119 - recommissioned 0, decommissioned 0, removed 39
+iteration 2200 - adversary controls 26.53190145293746% of the network (420/1583)
+H 2235 - recommissioned 0, decommissioned 0, removed 40
+iteration 2300 - adversary controls 27.219701879455606% of the network (420/1543)
+iteration 2400 - adversary controls 27.219701879455606% of the network (420/1543)
+H 2401 - recommissioned 0, decommissioned 0, removed 37
+H 2421 - recommissioned 0, decommissioned 0, removed 38
+H 2498 - recommissioned 0, decommissioned 0, removed 31
+iteration 2500 - adversary controls 29.18693537178596% of the network (420/1439)
+H 2596 - recommissioned 0, decommissioned 0, removed 34
+iteration 2600 - adversary controls 29.8932384341637% of the network (420/1405)
+H 2611 - recommissioned 0, decommissioned 0, removed 32
+H 2626 - recommissioned 0, decommissioned 0, removed 42
+H 2632 - recommissioned 0, decommissioned 0, removed 36
+H 2647 - recommissioned 0, decommissioned 0, removed 38
+iteration 2700 - adversary controls 33.175355450236964% of the network (420/1266)
+H 2723 - recommissioned 0, decommissioned 0, removed 31
+H 2749 - recommissioned 0, decommissioned 0, removed 36
+H 2770 - recommissioned 0, decommissioned 0, removed 28
+H 2791 - recommissioned 0, decommissioned 0, removed 36
+iteration 2800 - adversary controls 36.58536585365854% of the network (420/1148)
+H 2835 - recommissioned 0, decommissioned 0, removed 34
+H 2861 - recommissioned 0, decommissioned 0, removed 34
+H 2863 - recommissioned 0, decommissioned 0, removed 31
+H 2875 - recommissioned 0, decommissioned 0, removed 32
+H 2893 - recommissioned 0, decommissioned 0, removed 32
+iteration 2900 - adversary controls 41.42011834319527% of the network (420/1014)
+H 2904 - recommissioned 0, decommissioned 0, removed 34
+H 2925 - recommissioned 0, decommissioned 0, removed 28
+H 2943 - recommissioned 0, decommissioned 0, removed 35
+H 2948 - recommissioned 0, decommissioned 0, removed 28
+H 2969 - recommissioned 0, decommissioned 0, removed 31
+H 2974 - recommissioned 0, decommissioned 0, removed 30
+H 2980 - recommissioned 0, decommissioned 0, removed 29
+H 2997 - recommissioned 0, decommissioned 0, removed 28
+iteration 3000 - adversary controls 50.42016806722689% of the network (420/833)
+H 3002 - recommissioned 0, decommissioned 0, removed 35
+H 3015 - recommissioned 0, decommissioned 0, removed 30
+H 3016 - recommissioned 0, decommissioned 0, removed 28
+H 3021 - recommissioned 0, decommissioned 0, removed 35
+H 3026 - recommissioned 0, decommissioned 0, removed 26
+H 3029 - recommissioned 0, decommissioned 0, removed 23
+H 3037 - recommissioned 0, decommissioned 0, removed 29
+H 3040 - recommissioned 0, decommissioned 0, removed 26
+H 3043 - recommissioned 0, decommissioned 0, removed 31
+H 3045 - recommissioned 0, decommissioned 0, removed 28
+H 3047 - recommissioned 0, decommissioned 0, removed 30
+H 3055 - recommissioned 0, decommissioned 0, removed 33
+H 3056 - recommissioned 0, decommissioned 0, removed 29
+H 3059 - recommissioned 0, decommissioned 0, removed 23
+H 3062 - recommissioned 0, decommissioned 0, removed 36
+H 3063 - recommissioned 0, decommissioned 0, removed 25
+H 3067 - recommissioned 0, decommissioned 0, removed 32
+H 3078 - recommissioned 0, decommissioned 0, removed 26
+H 3085 - recommissioned 0, decommissioned 0, removed 29
+H 3086 - recommissioned 0, decommissioned 0, removed 28
+H 3087 - recommissioned 0, decommissioned 0, removed 25
+H 3088 - recommissioned 0, decommissioned 0, removed 26
+H 3096 - recommissioned 0, decommissioned 0, removed 26
+H 3098 - recommissioned 0, decommissioned 0, removed 28
+H 3099 - recommissioned 0, decommissioned 0, removed 32
+H 3100 - recommissioned 0, decommissioned 0, removed 24
+iteration 3100 - adversary controls 82.03125% of the network (420/512)
+adversary controls 82.03125% of the network (420/512)
+Attack 1: 101/206
+Attack 2: 0/0
+decom snodes: 0
+removed snodes: 1488
+cnt_algorithm_wrong: 0
